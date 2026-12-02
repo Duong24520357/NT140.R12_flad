@@ -1,4 +1,3 @@
-### Script này tạo ra bộ dữ liệu giả lập chuẩn shape `(N, 10, 11)` và có quy luật phân biệt rõ giữa `Benign` và `DDoS` (để khi M1/M3 chạy thử thuật toán FLAD và FedAvg, mô hình thực sự học được và tăng `F1-Score` qua từng round chứ không bị kẹt ở mức đoán ngẫu nhiên 50%):
 import os
 import h5py
 import numpy as np

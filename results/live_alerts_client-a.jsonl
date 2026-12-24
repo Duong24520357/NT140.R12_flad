@@ -1,0 +1,4 @@
+{"timestamp": "2026-12-24T05:50:16.960246+00:00", "client_id": "client-a", "src_ip": "172.28.0.100", "dst_ip": "172.28.0.21", "dst_port": 80, "proto": 6, "packets_in_window": 397, "ddos_prob": 0.99, "blocked": true}
+{"timestamp": "2026-12-24T05:50:16.976267+00:00", "client_id": "client-a", "src_ip": "172.28.0.21", "dst_ip": "172.28.0.100", "dst_port": 44444, "proto": 6, "packets_in_window": 396, "ddos_prob": 0.99, "blocked": false}
+{"timestamp": "2026-12-24T06:44:21.839267+00:00", "client_id": "client-a", "src_ip": "172.28.0.100", "dst_ip": "172.28.0.21", "dst_port": 80, "proto": 6, "packets_in_window": 104, "ddos_prob": 0.99, "blocked": true}
+{"timestamp": "2026-12-24T06:44:32.030202+00:00", "client_id": "client-a", "src_ip": "172.28.0.100", "dst_ip": "172.28.0.21", "dst_port": 80, "proto": 6, "packets_in_window": 398, "ddos_prob": 0.99, "blocked": false}

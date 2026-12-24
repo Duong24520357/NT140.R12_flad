@@ -1,0 +1,102 @@
+services:
+  fl-server:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    container_name: fl-server
+    hostname: fl-server
+    volumes:
+      - ../results:/app/results
+    networks:
+      flad-net:
+        ipv4_address: 172.28.0.10
+    command: python -m http.server 8000
+
+  client-a:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    container_name: client-a
+    hostname: client-a
+    cap_add:
+      - NET_ADMIN
+      - NET_RAW
+    environment:
+      - CLIENT_ID=client-a
+      - IFACE=eth0
+      - SERVER_IP=172.28.0.10
+      - ALLOWLIST_IPS=172.28.0.10,172.28.0.1,172.28.0.21,172.28.0.22,172.28.0.23
+      - THRESHOLD=0.85
+      - BLOCK_SECONDS=300
+    volumes:
+      - ../results:/app/results
+    networks:
+      flad-net:
+        ipv4_address: 172.28.0.21
+    command: python deploy/live_sniffer.py --client-id client-a --iface eth0 --auto-block
+
+  client-b:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    container_name: client-b
+    hostname: client-b
+    cap_add:
+      - NET_ADMIN
+      - NET_RAW
+    environment:
+      - CLIENT_ID=client-b
+      - IFACE=eth0
+      - SERVER_IP=172.28.0.10
+      - ALLOWLIST_IPS=172.28.0.10,172.28.0.1,172.28.0.21,172.28.0.22,172.28.0.23
+      - THRESHOLD=0.85
+      - BLOCK_SECONDS=300
+    volumes:
+      - ../results:/app/results
+    networks:
+      flad-net:
+        ipv4_address: 172.28.0.22
+    command: python deploy/live_sniffer.py --client-id client-b --iface eth0 --auto-block
+
+  client-c:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    container_name: client-c
+    hostname: client-c
+    cap_add:
+      - NET_ADMIN
+      - NET_RAW
+    environment:
+      - CLIENT_ID=client-c
+      - IFACE=eth0
+      - SERVER_IP=172.28.0.10
+      - ALLOWLIST_IPS=172.28.0.10,172.28.0.1,172.28.0.21,172.28.0.22,172.28.0.23
+      - THRESHOLD=0.85
+      - BLOCK_SECONDS=300
+    volumes:
+      - ../results:/app/results
+    networks:
+      flad-net:
+        ipv4_address: 172.28.0.23
+    command: python deploy/live_sniffer.py --client-id client-c --iface eth0
+
+  attacker:
+    build:
+      context: ..
+      dockerfile: deploy/Dockerfile
+    container_name: attacker
+    hostname: attacker
+    cap_add:
+      - NET_RAW
+    networks:
+      flad-net:
+        ipv4_address: 172.28.0.100
+    command: tail -f /dev/null
+
+networks:
+  flad-net:
+    driver: bridge
+    ipam:
+      config:
+        - subnet: 172.28.0.0/24

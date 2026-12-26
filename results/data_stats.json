@@ -1,0 +1,305 @@
+{
+  "source": "CIC-DDoS2019 (Mendeley DOI: 10.17632/ssnc74xm6r.1 / Kaggle dhoogla/cicddos2019)",
+  "selected_features": [
+    "Protocol",
+    "Flow Duration",
+    "Flow IAT Mean",
+    "Packet Length Min",
+    "Packet Length Max",
+    "Packet Length Mean",
+    "Fwd Header Length",
+    "SYN Flag Count",
+    "ACK Flag Count",
+    "RST Flag Count",
+    "Init Fwd Win Bytes"
+  ],
+  "total_windows": 8342,
+  "train_val_windows": 6673,
+  "global_test_windows": 1669,
+  "input_shape": [
+    10,
+    11
+  ],
+  "dtype": "float32",
+  "class_window_counts": {
+    "Benign": 4000,
+    "Syn": 1200,
+    "UDP": 1200,
+    "DNS": 366,
+    "NTP": 1200,
+    "LDAP": 334,
+    "WebDDoS": 42
+  },
+  "scenarios": {
+    "iid": {
+      "scenario": "iid",
+      "clients": {
+        "client_0": {
+          "total": 1113,
+          "train": 890,
+          "val": 223,
+          "class_counts": {
+            "Benign": 519,
+            "Syn": 162,
+            "UDP": 156,
+            "DNS": 60,
+            "NTP": 172,
+            "LDAP": 35,
+            "WebDDoS": 9
+          }
+        },
+        "client_1": {
+          "total": 1112,
+          "train": 889,
+          "val": 223,
+          "class_counts": {
+            "Benign": 529,
+            "Syn": 155,
+            "UDP": 152,
+            "DNS": 58,
+            "NTP": 175,
+            "LDAP": 38,
+            "WebDDoS": 5
+          }
+        },
+        "client_2": {
+          "total": 1112,
+          "train": 889,
+          "val": 223,
+          "class_counts": {
+            "Benign": 554,
+            "Syn": 167,
+            "UDP": 161,
+            "DNS": 47,
+            "NTP": 140,
+            "LDAP": 39,
+            "WebDDoS": 4
+          }
+        },
+        "client_3": {
+          "total": 1112,
+          "train": 889,
+          "val": 223,
+          "class_counts": {
+            "Benign": 551,
+            "Syn": 165,
+            "UDP": 168,
+            "DNS": 36,
+            "NTP": 135,
+            "LDAP": 49,
+            "WebDDoS": 8
+          }
+        },
+        "client_4": {
+          "total": 1112,
+          "train": 889,
+          "val": 223,
+          "class_counts": {
+            "Benign": 527,
+            "Syn": 168,
+            "UDP": 136,
+            "DNS": 51,
+            "NTP": 179,
+            "LDAP": 46,
+            "WebDDoS": 5
+          }
+        },
+        "client_5": {
+          "total": 1112,
+          "train": 889,
+          "val": 223,
+          "class_counts": {
+            "Benign": 520,
+            "Syn": 143,
+            "UDP": 187,
+            "DNS": 41,
+            "NTP": 159,
+            "LDAP": 60,
+            "WebDDoS": 2
+          }
+        }
+      },
+      "avg_jsd": 0.0547
+    },
+    "moderate_non_iid": {
+      "scenario": "moderate_non_iid",
+      "clients": {
+        "client_0": {
+          "total": 739,
+          "train": 591,
+          "val": 148,
+          "class_counts": {
+            "Benign": 393,
+            "Syn": 288,
+            "UDP": 1,
+            "DNS": 3,
+            "NTP": 32,
+            "LDAP": 22,
+            "WebDDoS": 0
+          }
+        },
+        "client_1": {
+          "total": 1584,
+          "train": 1267,
+          "val": 317,
+          "class_counts": {
+            "Benign": 579,
+            "Syn": 357,
+            "UDP": 508,
+            "DNS": 89,
+            "NTP": 37,
+            "LDAP": 11,
+            "WebDDoS": 3
+          }
+        },
+        "client_2": {
+          "total": 1535,
+          "train": 1228,
+          "val": 307,
+          "class_counts": {
+            "Benign": 983,
+            "Syn": 36,
+            "UDP": 65,
+            "DNS": 92,
+            "NTP": 336,
+            "LDAP": 23,
+            "WebDDoS": 0
+          }
+        },
+        "client_3": {
+          "total": 1422,
+          "train": 1137,
+          "val": 285,
+          "class_counts": {
+            "Benign": 754,
+            "Syn": 57,
+            "UDP": 69,
+            "DNS": 33,
+            "NTP": 490,
+            "LDAP": 1,
+            "WebDDoS": 18
+          }
+        },
+        "client_4": {
+          "total": 651,
+          "train": 520,
+          "val": 131,
+          "class_counts": {
+            "Benign": 58,
+            "Syn": 39,
+            "UDP": 220,
+            "DNS": 61,
+            "NTP": 64,
+            "LDAP": 209,
+            "WebDDoS": 0
+          }
+        },
+        "client_5": {
+          "total": 742,
+          "train": 593,
+          "val": 149,
+          "class_counts": {
+            "Benign": 433,
+            "Syn": 183,
+            "UDP": 97,
+            "DNS": 15,
+            "NTP": 1,
+            "LDAP": 1,
+            "WebDDoS": 12
+          }
+        }
+      },
+      "avg_jsd": 0.4966
+    },
+    "extreme_non_iid": {
+      "scenario": "extreme_non_iid",
+      "clients": {
+        "client_0": {
+          "total": 1494,
+          "train": 1195,
+          "val": 299,
+          "class_counts": {
+            "Benign": 534,
+            "Syn": 960,
+            "UDP": 0,
+            "DNS": 0,
+            "NTP": 0,
+            "LDAP": 0,
+            "WebDDoS": 0
+          }
+        },
+        "client_1": {
+          "total": 1494,
+          "train": 1195,
+          "val": 299,
+          "class_counts": {
+            "Benign": 534,
+            "Syn": 0,
+            "UDP": 960,
+            "DNS": 0,
+            "NTP": 0,
+            "LDAP": 0,
+            "WebDDoS": 0
+          }
+        },
+        "client_2": {
+          "total": 826,
+          "train": 660,
+          "val": 166,
+          "class_counts": {
+            "Benign": 533,
+            "Syn": 0,
+            "UDP": 0,
+            "DNS": 293,
+            "NTP": 0,
+            "LDAP": 0,
+            "WebDDoS": 0
+          }
+        },
+        "client_3": {
+          "total": 1493,
+          "train": 1194,
+          "val": 299,
+          "class_counts": {
+            "Benign": 533,
+            "Syn": 0,
+            "UDP": 0,
+            "DNS": 0,
+            "NTP": 960,
+            "LDAP": 0,
+            "WebDDoS": 0
+          }
+        },
+        "client_4": {
+          "total": 800,
+          "train": 640,
+          "val": 160,
+          "class_counts": {
+            "Benign": 533,
+            "Syn": 0,
+            "UDP": 0,
+            "DNS": 0,
+            "NTP": 0,
+            "LDAP": 267,
+            "WebDDoS": 0
+          }
+        },
+        "client_5": {
+          "total": 566,
+          "train": 452,
+          "val": 114,
+          "class_counts": {
+            "Benign": 533,
+            "Syn": 0,
+            "UDP": 0,
+            "DNS": 0,
+            "NTP": 0,
+            "LDAP": 0,
+            "WebDDoS": 33
+          }
+        }
+      },
+      "avg_jsd": 0.686
+    }
+  }
+}

@@ -1,0 +1,413 @@
+{
+  "algorithm": "Centralized",
+  "model_type": "1D-CNN",
+  "scenario": "extreme_non_iid",
+  "seed": 42,
+  "rounds": [
+    {
+      "round": 1,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "client_val_f1": {},
+      "assigned_epochs": {
+        "0": 1,
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1
+      },
+      "global_test_accuracy": 0.9946,
+      "global_test_precision": 0.9988,
+      "global_test_recall": 0.9908,
+      "global_test_f1": 0.9948,
+      "global_test_fpr": 0.0013,
+      "round_comm_bytes": 2369184,
+      "round_time_sec": 1.514
+    },
+    {
+      "round": 2,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "client_val_f1": {},
+      "assigned_epochs": {
+        "0": 1,
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1
+      },
+      "global_test_accuracy": 0.9976,
+      "global_test_precision": 0.9977,
+      "global_test_recall": 0.9977,
+      "global_test_f1": 0.9977,
+      "global_test_fpr": 0.0025,
+      "round_comm_bytes": 0,
+      "round_time_sec": 0.409
+    },
+    {
+      "round": 3,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "client_val_f1": {},
+      "assigned_epochs": {
+        "0": 1,
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1
+      },
+      "global_test_accuracy": 0.9994,
+      "global_test_precision": 1.0,
+      "global_test_recall": 0.9988,
+      "global_test_f1": 0.9994,
+      "global_test_fpr": 0.0,
+      "round_comm_bytes": 0,
+      "round_time_sec": 0.41
+    },
+    {
+      "round": 4,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "client_val_f1": {},
+      "assigned_epochs": {
+        "0": 1,
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1
+      },
+      "global_test_accuracy": 0.9994,
+      "global_test_precision": 1.0,
+      "global_test_recall": 0.9988,
+      "global_test_f1": 0.9994,
+      "global_test_fpr": 0.0,
+      "round_comm_bytes": 0,
+      "round_time_sec": 0.427
+    },
+    {
+      "round": 5,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "client_val_f1": {},
+      "assigned_epochs": {
+        "0": 1,
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1
+      },
+      "global_test_accuracy": 1.0,
+      "global_test_precision": 1.0,
+      "global_test_recall": 1.0,
+      "global_test_f1": 1.0,
+      "global_test_fpr": 0.0,
+      "round_comm_bytes": 0,
+      "round_time_sec": 0.428
+    },
+    {
+      "round": 6,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "client_val_f1": {},
+      "assigned_epochs": {
+        "0": 1,
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1
+      },
+      "global_test_accuracy": 1.0,
+      "global_test_precision": 1.0,
+      "global_test_recall": 1.0,
+      "global_test_f1": 1.0,
+      "global_test_fpr": 0.0,
+      "round_comm_bytes": 0,
+      "round_time_sec": 0.453
+    },
+    {
+      "round": 7,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "client_val_f1": {},
+      "assigned_epochs": {
+        "0": 1,
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1
+      },
+      "global_test_accuracy": 1.0,
+      "global_test_precision": 1.0,
+      "global_test_recall": 1.0,
+      "global_test_f1": 1.0,
+      "global_test_fpr": 0.0,
+      "round_comm_bytes": 0,
+      "round_time_sec": 0.404
+    },
+    {
+      "round": 8,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "client_val_f1": {},
+      "assigned_epochs": {
+        "0": 1,
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1
+      },
+      "global_test_accuracy": 1.0,
+      "global_test_precision": 1.0,
+      "global_test_recall": 1.0,
+      "global_test_f1": 1.0,
+      "global_test_fpr": 0.0,
+      "round_comm_bytes": 0,
+      "round_time_sec": 0.405
+    },
+    {
+      "round": 9,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "client_val_f1": {},
+      "assigned_epochs": {
+        "0": 1,
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1
+      },
+      "global_test_accuracy": 1.0,
+      "global_test_precision": 1.0,
+      "global_test_recall": 1.0,
+      "global_test_f1": 1.0,
+      "global_test_fpr": 0.0,
+      "round_comm_bytes": 0,
+      "round_time_sec": 0.407
+    },
+    {
+      "round": 10,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "client_val_f1": {},
+      "assigned_epochs": {
+        "0": 1,
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1
+      },
+      "global_test_accuracy": 1.0,
+      "global_test_precision": 1.0,
+      "global_test_recall": 1.0,
+      "global_test_f1": 1.0,
+      "global_test_fpr": 0.0,
+      "round_comm_bytes": 0,
+      "round_time_sec": 0.418
+    },
+    {
+      "round": 11,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "client_val_f1": {},
+      "assigned_epochs": {
+        "0": 1,
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1
+      },
+      "global_test_accuracy": 1.0,
+      "global_test_precision": 1.0,
+      "global_test_recall": 1.0,
+      "global_test_f1": 1.0,
+      "global_test_fpr": 0.0,
+      "round_comm_bytes": 0,
+      "round_time_sec": 0.434
+    },
+    {
+      "round": 12,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "client_val_f1": {},
+      "assigned_epochs": {
+        "0": 1,
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1
+      },
+      "global_test_accuracy": 1.0,
+      "global_test_precision": 1.0,
+      "global_test_recall": 1.0,
+      "global_test_f1": 1.0,
+      "global_test_fpr": 0.0,
+      "round_comm_bytes": 0,
+      "round_time_sec": 0.426
+    },
+    {
+      "round": 13,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "client_val_f1": {},
+      "assigned_epochs": {
+        "0": 1,
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1
+      },
+      "global_test_accuracy": 1.0,
+      "global_test_precision": 1.0,
+      "global_test_recall": 1.0,
+      "global_test_f1": 1.0,
+      "global_test_fpr": 0.0,
+      "round_comm_bytes": 0,
+      "round_time_sec": 0.422
+    },
+    {
+      "round": 14,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "client_val_f1": {},
+      "assigned_epochs": {
+        "0": 1,
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1
+      },
+      "global_test_accuracy": 1.0,
+      "global_test_precision": 1.0,
+      "global_test_recall": 1.0,
+      "global_test_f1": 1.0,
+      "global_test_fpr": 0.0,
+      "round_comm_bytes": 0,
+      "round_time_sec": 0.42
+    },
+    {
+      "round": 15,
+      "selected_clients": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "client_val_f1": {},
+      "assigned_epochs": {
+        "0": 1,
+        "1": 1,
+        "2": 1,
+        "3": 1,
+        "4": 1,
+        "5": 1
+      },
+      "global_test_accuracy": 1.0,
+      "global_test_precision": 1.0,
+      "global_test_recall": 1.0,
+      "global_test_f1": 1.0,
+      "global_test_fpr": 0.0,
+      "round_comm_bytes": 0,
+      "round_time_sec": 0.418
+    }
+  ]
+}

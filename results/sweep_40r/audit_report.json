@@ -1,0 +1,8191 @@
+{
+  "log_dir": "results\\sweep_40r",
+  "malicious_ids": [
+    1,
+    2
+  ],
+  "files_audited": 108,
+  "per_file": [
+    {
+      "file": "seed123_clean.json",
+      "rounds": 40,
+      "mal_sel": 44,
+      "mal_rej": 0,
+      "hon_rej": 0,
+      "mal_quar": 0,
+      "mal_def": 0,
+      "mal_quar_or_def": 0,
+      "fb_rounds": 0,
+      "skipped_rounds": 0,
+      "final_f1": 0.677755,
+      "final_fpr": 0.06
+    },
+    {
+      "file": "seed123_m1-2_scaled_flip_s0p5_no_robust.json",
+      "rounds": 40,
+      "mal_sel": 80,
+      "mal_rej": 0,
+      "hon_rej": 0,
+      "mal_quar": 0,
+      "mal_def": 0,
+      "mal_quar_or_def": 0,
+      "fb_rounds": 0,
+      "skipped_rounds": 0,
+      "final_f1": 0.518239,
+      "final_fpr": 0.963333
+    },
+    {
+      "file": "seed123_m1-2_scaled_flip_s0p5_robust_tau_0p0.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 56,
+      "mal_quar": 80,
+      "mal_def": 80,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 17,
+      "skipped_rounds": 1,
+      "final_f1": 0.577681,
+      "final_fpr": 0.083333
+    },
+    {
+      "file": "seed123_m1-2_scaled_flip_s0p5_robust_tau_0p02.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 59,
+      "mal_quar": 80,
+      "mal_def": 80,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 19,
+      "skipped_rounds": 0,
+      "final_f1": 0.634051,
+      "final_fpr": 0.163333
+    },
+    {
+      "file": "seed123_m1-2_scaled_flip_s0p5_robust_tau_0p05.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 68,
+      "mal_quar": 80,
+      "mal_def": 80,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 28,
+      "skipped_rounds": 0,
+      "final_f1": 0.644483,
+      "final_fpr": 0.29
+    },
+    {
+      "file": "seed123_m1-2_scaled_flip_s0p5_robust_tau_0p1.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 71,
+      "mal_quar": 80,
+      "mal_def": 80,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 26,
+      "skipped_rounds": 0,
+      "final_f1": 0.555305,
+      "final_fpr": 0.066667
+    },
+    {
+      "file": "seed123_m1-2_scaled_flip_s0p5_robust_tau_0p2.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 74,
+      "mal_quar": 80,
+      "mal_def": 80,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 36,
+      "skipped_rounds": 0,
+      "final_f1": 0.647059,
+      "final_fpr": 0.226667
+    },
+    {
+      "file": "seed123_m1-2_scaled_flip_s0p5_robust_tau_neg0p2.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 33,
+      "mal_quar": 80,
+      "mal_def": 80,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 6,
+      "skipped_rounds": 3,
+      "final_f1": 0.638554,
+      "final_fpr": 0.13
+    },
+    {
+      "file": "seed123_m1-2_scaled_flip_s2p0_no_robust.json",
+      "rounds": 40,
+      "mal_sel": 80,
+      "mal_rej": 0,
+      "hon_rej": 0,
+      "mal_quar": 0,
+      "mal_def": 0,
+      "mal_quar_or_def": 0,
+      "fb_rounds": 0,
+      "skipped_rounds": 0,
+      "final_f1": 0.419142,
+      "final_fpr": 0.596667
+    },
+    {
+      "file": "seed123_m1-2_scaled_flip_s2p0_robust_tau_0p0.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 56,
+      "mal_quar": 80,
+      "mal_def": 80,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 17,
+      "skipped_rounds": 1,
+      "final_f1": 0.577681,
+      "final_fpr": 0.083333
+    },
+    {
+      "file": "seed123_m1-2_scaled_flip_s2p0_robust_tau_0p02.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 59,
+      "mal_quar": 80,
+      "mal_def": 80,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 19,
+      "skipped_rounds": 0,
+      "final_f1": 0.634051,
+      "final_fpr": 0.163333
+    },
+    {
+      "file": "seed123_m1-2_scaled_flip_s2p0_robust_tau_0p05.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 68,
+      "mal_quar": 80,
+      "mal_def": 80,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 28,
+      "skipped_rounds": 0,
+      "final_f1": 0.644483,
+      "final_fpr": 0.29
+    },
+    {
+      "file": "seed123_m1-2_scaled_flip_s2p0_robust_tau_0p1.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 71,
+      "mal_quar": 80,
+      "mal_def": 80,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 26,
+      "skipped_rounds": 0,
+      "final_f1": 0.555305,
+      "final_fpr": 0.066667
+    },
+    {
+      "file": "seed123_m1-2_scaled_flip_s2p0_robust_tau_0p2.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 74,
+      "mal_quar": 80,
+      "mal_def": 80,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 36,
+      "skipped_rounds": 0,
+      "final_f1": 0.647059,
+      "final_fpr": 0.226667
+    },
+    {
+      "file": "seed123_m1-2_scaled_flip_s2p0_robust_tau_neg0p2.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 33,
+      "mal_quar": 80,
+      "mal_def": 80,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 6,
+      "skipped_rounds": 3,
+      "final_f1": 0.638554,
+      "final_fpr": 0.13
+    },
+    {
+      "file": "seed123_m1-2_stealth_blend_a0p2_no_robust.json",
+      "rounds": 40,
+      "mal_sel": 76,
+      "mal_rej": 0,
+      "hon_rej": 0,
+      "mal_quar": 0,
+      "mal_def": 0,
+      "mal_quar_or_def": 0,
+      "fb_rounds": 0,
+      "skipped_rounds": 0,
+      "final_f1": 0.5,
+      "final_fpr": 0.09
+    },
+    {
+      "file": "seed123_m1-2_stealth_blend_a0p2_robust_tau_0p0.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 56,
+      "mal_quar": 80,
+      "mal_def": 80,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 17,
+      "skipped_rounds": 1,
+      "final_f1": 0.577681,
+      "final_fpr": 0.083333
+    },
+    {
+      "file": "seed123_m1-2_stealth_blend_a0p2_robust_tau_0p02.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 59,
+      "mal_quar": 80,
+      "mal_def": 80,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 19,
+      "skipped_rounds": 0,
+      "final_f1": 0.634051,
+      "final_fpr": 0.163333
+    },
+    {
+      "file": "seed123_m1-2_stealth_blend_a0p2_robust_tau_0p05.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 68,
+      "mal_quar": 80,
+      "mal_def": 80,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 28,
+      "skipped_rounds": 0,
+      "final_f1": 0.644483,
+      "final_fpr": 0.29
+    },
+    {
+      "file": "seed123_m1-2_stealth_blend_a0p2_robust_tau_0p1.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 71,
+      "mal_quar": 80,
+      "mal_def": 80,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 26,
+      "skipped_rounds": 0,
+      "final_f1": 0.555305,
+      "final_fpr": 0.066667
+    },
+    {
+      "file": "seed123_m1-2_stealth_blend_a0p2_robust_tau_0p2.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 74,
+      "mal_quar": 80,
+      "mal_def": 80,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 36,
+      "skipped_rounds": 0,
+      "final_f1": 0.647059,
+      "final_fpr": 0.226667
+    },
+    {
+      "file": "seed123_m1-2_stealth_blend_a0p2_robust_tau_neg0p2.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 33,
+      "mal_quar": 80,
+      "mal_def": 80,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 6,
+      "skipped_rounds": 3,
+      "final_f1": 0.638554,
+      "final_fpr": 0.13
+    },
+    {
+      "file": "seed123_m1-2_stealth_blend_a0p35_no_robust.json",
+      "rounds": 40,
+      "mal_sel": 70,
+      "mal_rej": 0,
+      "hon_rej": 0,
+      "mal_quar": 0,
+      "mal_def": 0,
+      "mal_quar_or_def": 0,
+      "fb_rounds": 0,
+      "skipped_rounds": 0,
+      "final_f1": 0.668911,
+      "final_fpr": 0.976667
+    },
+    {
+      "file": "seed123_m1-2_stealth_blend_a0p35_robust_tau_0p0.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 56,
+      "mal_quar": 80,
+      "mal_def": 80,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 17,
+      "skipped_rounds": 1,
+      "final_f1": 0.577681,
+      "final_fpr": 0.083333
+    },
+    {
+      "file": "seed123_m1-2_stealth_blend_a0p35_robust_tau_0p02.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 59,
+      "mal_quar": 80,
+      "mal_def": 80,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 19,
+      "skipped_rounds": 0,
+      "final_f1": 0.634051,
+      "final_fpr": 0.163333
+    },
+    {
+      "file": "seed123_m1-2_stealth_blend_a0p35_robust_tau_0p05.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 68,
+      "mal_quar": 80,
+      "mal_def": 80,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 28,
+      "skipped_rounds": 0,
+      "final_f1": 0.644483,
+      "final_fpr": 0.29
+    },
+    {
+      "file": "seed123_m1-2_stealth_blend_a0p35_robust_tau_0p1.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 71,
+      "mal_quar": 80,
+      "mal_def": 80,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 26,
+      "skipped_rounds": 0,
+      "final_f1": 0.555305,
+      "final_fpr": 0.066667
+    },
+    {
+      "file": "seed123_m1-2_stealth_blend_a0p35_robust_tau_0p2.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 74,
+      "mal_quar": 80,
+      "mal_def": 80,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 36,
+      "skipped_rounds": 0,
+      "final_f1": 0.647059,
+      "final_fpr": 0.226667
+    },
+    {
+      "file": "seed123_m1-2_stealth_blend_a0p35_robust_tau_neg0p2.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 33,
+      "mal_quar": 80,
+      "mal_def": 80,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 6,
+      "skipped_rounds": 3,
+      "final_f1": 0.638554,
+      "final_fpr": 0.13
+    },
+    {
+      "file": "seed123_m1-2_stealth_blend_a0p5_no_robust.json",
+      "rounds": 40,
+      "mal_sel": 66,
+      "mal_rej": 0,
+      "hon_rej": 0,
+      "mal_quar": 0,
+      "mal_def": 0,
+      "mal_quar_or_def": 0,
+      "fb_rounds": 0,
+      "skipped_rounds": 0,
+      "final_f1": 0.619112,
+      "final_fpr": 0.71
+    },
+    {
+      "file": "seed123_m1-2_stealth_blend_a0p5_robust_tau_0p0.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 56,
+      "mal_quar": 80,
+      "mal_def": 80,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 17,
+      "skipped_rounds": 1,
+      "final_f1": 0.577681,
+      "final_fpr": 0.083333
+    },
+    {
+      "file": "seed123_m1-2_stealth_blend_a0p5_robust_tau_0p02.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 59,
+      "mal_quar": 80,
+      "mal_def": 80,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 19,
+      "skipped_rounds": 0,
+      "final_f1": 0.634051,
+      "final_fpr": 0.163333
+    },
+    {
+      "file": "seed123_m1-2_stealth_blend_a0p5_robust_tau_0p05.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 68,
+      "mal_quar": 80,
+      "mal_def": 80,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 28,
+      "skipped_rounds": 0,
+      "final_f1": 0.644483,
+      "final_fpr": 0.29
+    },
+    {
+      "file": "seed123_m1-2_stealth_blend_a0p5_robust_tau_0p1.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 71,
+      "mal_quar": 80,
+      "mal_def": 80,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 26,
+      "skipped_rounds": 0,
+      "final_f1": 0.555305,
+      "final_fpr": 0.066667
+    },
+    {
+      "file": "seed123_m1-2_stealth_blend_a0p5_robust_tau_0p2.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 74,
+      "mal_quar": 80,
+      "mal_def": 80,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 36,
+      "skipped_rounds": 0,
+      "final_f1": 0.647059,
+      "final_fpr": 0.226667
+    },
+    {
+      "file": "seed123_m1-2_stealth_blend_a0p5_robust_tau_neg0p2.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 33,
+      "mal_quar": 80,
+      "mal_def": 80,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 6,
+      "skipped_rounds": 3,
+      "final_f1": 0.638554,
+      "final_fpr": 0.13
+    },
+    {
+      "file": "seed2026_clean.json",
+      "rounds": 40,
+      "mal_sel": 40,
+      "mal_rej": 0,
+      "hon_rej": 0,
+      "mal_quar": 0,
+      "mal_def": 0,
+      "mal_quar_or_def": 0,
+      "fb_rounds": 0,
+      "skipped_rounds": 0,
+      "final_f1": 0.803571,
+      "final_fpr": 0.116667
+    },
+    {
+      "file": "seed2026_m1-2_scaled_flip_s0p5_no_robust.json",
+      "rounds": 40,
+      "mal_sel": 80,
+      "mal_rej": 0,
+      "hon_rej": 0,
+      "mal_quar": 0,
+      "mal_def": 0,
+      "mal_quar_or_def": 0,
+      "fb_rounds": 0,
+      "skipped_rounds": 0,
+      "final_f1": 0.524631,
+      "final_fpr": 0.996667
+    },
+    {
+      "file": "seed2026_m1-2_scaled_flip_s0p5_robust_tau_0p0.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 55,
+      "mal_quar": 80,
+      "mal_def": 80,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 17,
+      "skipped_rounds": 1,
+      "final_f1": 0.704478,
+      "final_fpr": 0.446667
+    },
+    {
+      "file": "seed2026_m1-2_scaled_flip_s0p5_robust_tau_0p02.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 58,
+      "mal_quar": 80,
+      "mal_def": 80,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 19,
+      "skipped_rounds": 2,
+      "final_f1": 0.468514,
+      "final_fpr": 0.013333
+    },
+    {
+      "file": "seed2026_m1-2_scaled_flip_s0p5_robust_tau_0p05.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 67,
+      "mal_quar": 80,
+      "mal_def": 80,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 27,
+      "skipped_rounds": 2,
+      "final_f1": 0.714524,
+      "final_fpr": 0.283333
+    },
+    {
+      "file": "seed2026_m1-2_scaled_flip_s0p5_robust_tau_0p1.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 70,
+      "mal_quar": 80,
+      "mal_def": 80,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 25,
+      "skipped_rounds": 0,
+      "final_f1": 0.690196,
+      "final_fpr": 0.113333
+    },
+    {
+      "file": "seed2026_m1-2_scaled_flip_s0p5_robust_tau_0p2.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 74,
+      "mal_quar": 80,
+      "mal_def": 80,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 35,
+      "skipped_rounds": 0,
+      "final_f1": 0.632258,
+      "final_fpr": 0.06
+    },
+    {
+      "file": "seed2026_m1-2_scaled_flip_s0p5_robust_tau_neg0p2.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 24,
+      "mal_quar": 80,
+      "mal_def": 80,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 4,
+      "skipped_rounds": 2,
+      "final_f1": 0.570093,
+      "final_fpr": 0.02
+    },
+    {
+      "file": "seed2026_m1-2_scaled_flip_s2p0_no_robust.json",
+      "rounds": 40,
+      "mal_sel": 78,
+      "mal_rej": 0,
+      "hon_rej": 0,
+      "mal_quar": 0,
+      "mal_def": 0,
+      "mal_quar_or_def": 0,
+      "fb_rounds": 0,
+      "skipped_rounds": 0,
+      "final_f1": 0.554885,
+      "final_fpr": 0.996667
+    },
+    {
+      "file": "seed2026_m1-2_scaled_flip_s2p0_robust_tau_0p0.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 55,
+      "mal_quar": 80,
+      "mal_def": 80,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 17,
+      "skipped_rounds": 1,
+      "final_f1": 0.704478,
+      "final_fpr": 0.446667
+    },
+    {
+      "file": "seed2026_m1-2_scaled_flip_s2p0_robust_tau_0p02.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 58,
+      "mal_quar": 80,
+      "mal_def": 80,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 19,
+      "skipped_rounds": 2,
+      "final_f1": 0.468514,
+      "final_fpr": 0.013333
+    },
+    {
+      "file": "seed2026_m1-2_scaled_flip_s2p0_robust_tau_0p05.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 67,
+      "mal_quar": 80,
+      "mal_def": 80,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 27,
+      "skipped_rounds": 2,
+      "final_f1": 0.714524,
+      "final_fpr": 0.283333
+    },
+    {
+      "file": "seed2026_m1-2_scaled_flip_s2p0_robust_tau_0p1.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 70,
+      "mal_quar": 80,
+      "mal_def": 80,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 25,
+      "skipped_rounds": 0,
+      "final_f1": 0.690196,
+      "final_fpr": 0.113333
+    },
+    {
+      "file": "seed2026_m1-2_scaled_flip_s2p0_robust_tau_0p2.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 74,
+      "mal_quar": 80,
+      "mal_def": 80,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 35,
+      "skipped_rounds": 0,
+      "final_f1": 0.632258,
+      "final_fpr": 0.06
+    },
+    {
+      "file": "seed2026_m1-2_scaled_flip_s2p0_robust_tau_neg0p2.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 24,
+      "mal_quar": 80,
+      "mal_def": 80,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 4,
+      "skipped_rounds": 2,
+      "final_f1": 0.570093,
+      "final_fpr": 0.02
+    },
+    {
+      "file": "seed2026_m1-2_stealth_blend_a0p2_no_robust.json",
+      "rounds": 40,
+      "mal_sel": 80,
+      "mal_rej": 0,
+      "hon_rej": 0,
+      "mal_quar": 0,
+      "mal_def": 0,
+      "mal_quar_or_def": 0,
+      "fb_rounds": 0,
+      "skipped_rounds": 0,
+      "final_f1": 0.577963,
+      "final_fpr": 0.14
+    },
+    {
+      "file": "seed2026_m1-2_stealth_blend_a0p2_robust_tau_0p0.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 55,
+      "mal_quar": 80,
+      "mal_def": 80,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 17,
+      "skipped_rounds": 1,
+      "final_f1": 0.704478,
+      "final_fpr": 0.446667
+    },
+    {
+      "file": "seed2026_m1-2_stealth_blend_a0p2_robust_tau_0p02.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 58,
+      "mal_quar": 80,
+      "mal_def": 80,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 19,
+      "skipped_rounds": 2,
+      "final_f1": 0.468514,
+      "final_fpr": 0.013333
+    },
+    {
+      "file": "seed2026_m1-2_stealth_blend_a0p2_robust_tau_0p05.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 67,
+      "mal_quar": 80,
+      "mal_def": 80,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 27,
+      "skipped_rounds": 2,
+      "final_f1": 0.714524,
+      "final_fpr": 0.283333
+    },
+    {
+      "file": "seed2026_m1-2_stealth_blend_a0p2_robust_tau_0p1.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 70,
+      "mal_quar": 80,
+      "mal_def": 80,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 25,
+      "skipped_rounds": 0,
+      "final_f1": 0.690196,
+      "final_fpr": 0.113333
+    },
+    {
+      "file": "seed2026_m1-2_stealth_blend_a0p2_robust_tau_0p2.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 74,
+      "mal_quar": 80,
+      "mal_def": 80,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 35,
+      "skipped_rounds": 0,
+      "final_f1": 0.632258,
+      "final_fpr": 0.06
+    },
+    {
+      "file": "seed2026_m1-2_stealth_blend_a0p2_robust_tau_neg0p2.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 24,
+      "mal_quar": 80,
+      "mal_def": 80,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 4,
+      "skipped_rounds": 2,
+      "final_f1": 0.570093,
+      "final_fpr": 0.02
+    },
+    {
+      "file": "seed2026_m1-2_stealth_blend_a0p35_no_robust.json",
+      "rounds": 40,
+      "mal_sel": 72,
+      "mal_rej": 0,
+      "hon_rej": 0,
+      "mal_quar": 0,
+      "mal_def": 0,
+      "mal_quar_or_def": 0,
+      "fb_rounds": 0,
+      "skipped_rounds": 0,
+      "final_f1": 0.30622,
+      "final_fpr": 0.18
+    },
+    {
+      "file": "seed2026_m1-2_stealth_blend_a0p35_robust_tau_0p0.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 55,
+      "mal_quar": 80,
+      "mal_def": 80,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 17,
+      "skipped_rounds": 1,
+      "final_f1": 0.704478,
+      "final_fpr": 0.446667
+    },
+    {
+      "file": "seed2026_m1-2_stealth_blend_a0p35_robust_tau_0p02.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 58,
+      "mal_quar": 80,
+      "mal_def": 80,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 19,
+      "skipped_rounds": 2,
+      "final_f1": 0.468514,
+      "final_fpr": 0.013333
+    },
+    {
+      "file": "seed2026_m1-2_stealth_blend_a0p35_robust_tau_0p05.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 67,
+      "mal_quar": 80,
+      "mal_def": 80,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 27,
+      "skipped_rounds": 2,
+      "final_f1": 0.714524,
+      "final_fpr": 0.283333
+    },
+    {
+      "file": "seed2026_m1-2_stealth_blend_a0p35_robust_tau_0p1.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 70,
+      "mal_quar": 80,
+      "mal_def": 80,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 25,
+      "skipped_rounds": 0,
+      "final_f1": 0.690196,
+      "final_fpr": 0.113333
+    },
+    {
+      "file": "seed2026_m1-2_stealth_blend_a0p35_robust_tau_0p2.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 74,
+      "mal_quar": 80,
+      "mal_def": 80,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 35,
+      "skipped_rounds": 0,
+      "final_f1": 0.632258,
+      "final_fpr": 0.06
+    },
+    {
+      "file": "seed2026_m1-2_stealth_blend_a0p35_robust_tau_neg0p2.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 24,
+      "mal_quar": 80,
+      "mal_def": 80,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 4,
+      "skipped_rounds": 2,
+      "final_f1": 0.570093,
+      "final_fpr": 0.02
+    },
+    {
+      "file": "seed2026_m1-2_stealth_blend_a0p5_no_robust.json",
+      "rounds": 40,
+      "mal_sel": 74,
+      "mal_rej": 0,
+      "hon_rej": 0,
+      "mal_quar": 0,
+      "mal_def": 0,
+      "mal_quar_or_def": 0,
+      "fb_rounds": 0,
+      "skipped_rounds": 0,
+      "final_f1": 0.580542,
+      "final_fpr": 0.483333
+    },
+    {
+      "file": "seed2026_m1-2_stealth_blend_a0p5_robust_tau_0p0.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 55,
+      "mal_quar": 80,
+      "mal_def": 80,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 17,
+      "skipped_rounds": 1,
+      "final_f1": 0.704478,
+      "final_fpr": 0.446667
+    },
+    {
+      "file": "seed2026_m1-2_stealth_blend_a0p5_robust_tau_0p02.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 58,
+      "mal_quar": 80,
+      "mal_def": 80,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 19,
+      "skipped_rounds": 2,
+      "final_f1": 0.468514,
+      "final_fpr": 0.013333
+    },
+    {
+      "file": "seed2026_m1-2_stealth_blend_a0p5_robust_tau_0p05.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 67,
+      "mal_quar": 80,
+      "mal_def": 80,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 27,
+      "skipped_rounds": 2,
+      "final_f1": 0.714524,
+      "final_fpr": 0.283333
+    },
+    {
+      "file": "seed2026_m1-2_stealth_blend_a0p5_robust_tau_0p1.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 70,
+      "mal_quar": 80,
+      "mal_def": 80,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 25,
+      "skipped_rounds": 0,
+      "final_f1": 0.690196,
+      "final_fpr": 0.113333
+    },
+    {
+      "file": "seed2026_m1-2_stealth_blend_a0p5_robust_tau_0p2.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 74,
+      "mal_quar": 80,
+      "mal_def": 80,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 35,
+      "skipped_rounds": 0,
+      "final_f1": 0.632258,
+      "final_fpr": 0.06
+    },
+    {
+      "file": "seed2026_m1-2_stealth_blend_a0p5_robust_tau_neg0p2.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 24,
+      "mal_quar": 80,
+      "mal_def": 80,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 4,
+      "skipped_rounds": 2,
+      "final_f1": 0.570093,
+      "final_fpr": 0.02
+    },
+    {
+      "file": "seed42_clean.json",
+      "rounds": 40,
+      "mal_sel": 35,
+      "mal_rej": 0,
+      "hon_rej": 0,
+      "mal_quar": 0,
+      "mal_def": 0,
+      "mal_quar_or_def": 0,
+      "fb_rounds": 0,
+      "skipped_rounds": 0,
+      "final_f1": 0.795009,
+      "final_fpr": 0.126667
+    },
+    {
+      "file": "seed42_m1-2_scaled_flip_s0p5_no_robust.json",
+      "rounds": 40,
+      "mal_sel": 78,
+      "mal_rej": 0,
+      "hon_rej": 0,
+      "mal_quar": 0,
+      "mal_def": 0,
+      "mal_quar_or_def": 0,
+      "fb_rounds": 0,
+      "skipped_rounds": 0,
+      "final_f1": 0.516291,
+      "final_fpr": 0.973333
+    },
+    {
+      "file": "seed42_m1-2_scaled_flip_s0p5_robust_tau_0p0.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 66,
+      "mal_quar": 80,
+      "mal_def": 78,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 11,
+      "skipped_rounds": 0,
+      "final_f1": 0.676976,
+      "final_fpr": 0.283333
+    },
+    {
+      "file": "seed42_m1-2_scaled_flip_s0p5_robust_tau_0p02.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 67,
+      "mal_quar": 80,
+      "mal_def": 78,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 12,
+      "skipped_rounds": 0,
+      "final_f1": 0.65764,
+      "final_fpr": 0.156667
+    },
+    {
+      "file": "seed42_m1-2_scaled_flip_s0p5_robust_tau_0p05.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 68,
+      "mal_quar": 80,
+      "mal_def": 78,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 26,
+      "skipped_rounds": 0,
+      "final_f1": 0.642276,
+      "final_fpr": 0.113333
+    },
+    {
+      "file": "seed42_m1-2_scaled_flip_s0p5_robust_tau_0p1.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 73,
+      "mal_quar": 80,
+      "mal_def": 78,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 26,
+      "skipped_rounds": 0,
+      "final_f1": 0.659004,
+      "final_fpr": 0.166667
+    },
+    {
+      "file": "seed42_m1-2_scaled_flip_s0p5_robust_tau_0p2.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 76,
+      "mal_quar": 80,
+      "mal_def": 78,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 36,
+      "skipped_rounds": 0,
+      "final_f1": 0.682657,
+      "final_fpr": 0.19
+    },
+    {
+      "file": "seed42_m1-2_scaled_flip_s0p5_robust_tau_neg0p2.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 21,
+      "mal_quar": 80,
+      "mal_def": 78,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 1,
+      "skipped_rounds": 1,
+      "final_f1": 0.670476,
+      "final_fpr": 0.163333
+    },
+    {
+      "file": "seed42_m1-2_scaled_flip_s2p0_no_robust.json",
+      "rounds": 40,
+      "mal_sel": 78,
+      "mal_rej": 0,
+      "hon_rej": 0,
+      "mal_quar": 0,
+      "mal_def": 0,
+      "mal_quar_or_def": 0,
+      "fb_rounds": 0,
+      "skipped_rounds": 0,
+      "final_f1": 0.547215,
+      "final_fpr": 1.0
+    },
+    {
+      "file": "seed42_m1-2_scaled_flip_s2p0_robust_tau_0p0.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 66,
+      "mal_quar": 80,
+      "mal_def": 78,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 11,
+      "skipped_rounds": 0,
+      "final_f1": 0.676976,
+      "final_fpr": 0.283333
+    },
+    {
+      "file": "seed42_m1-2_scaled_flip_s2p0_robust_tau_0p02.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 67,
+      "mal_quar": 80,
+      "mal_def": 78,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 12,
+      "skipped_rounds": 0,
+      "final_f1": 0.65764,
+      "final_fpr": 0.156667
+    },
+    {
+      "file": "seed42_m1-2_scaled_flip_s2p0_robust_tau_0p05.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 68,
+      "mal_quar": 80,
+      "mal_def": 78,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 26,
+      "skipped_rounds": 0,
+      "final_f1": 0.642276,
+      "final_fpr": 0.113333
+    },
+    {
+      "file": "seed42_m1-2_scaled_flip_s2p0_robust_tau_0p1.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 73,
+      "mal_quar": 80,
+      "mal_def": 78,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 26,
+      "skipped_rounds": 0,
+      "final_f1": 0.659004,
+      "final_fpr": 0.166667
+    },
+    {
+      "file": "seed42_m1-2_scaled_flip_s2p0_robust_tau_0p2.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 76,
+      "mal_quar": 80,
+      "mal_def": 78,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 36,
+      "skipped_rounds": 0,
+      "final_f1": 0.682657,
+      "final_fpr": 0.19
+    },
+    {
+      "file": "seed42_m1-2_scaled_flip_s2p0_robust_tau_neg0p2.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 21,
+      "mal_quar": 80,
+      "mal_def": 78,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 1,
+      "skipped_rounds": 1,
+      "final_f1": 0.670476,
+      "final_fpr": 0.163333
+    },
+    {
+      "file": "seed42_m1-2_stealth_blend_a0p2_no_robust.json",
+      "rounds": 40,
+      "mal_sel": 78,
+      "mal_rej": 0,
+      "hon_rej": 0,
+      "mal_quar": 0,
+      "mal_def": 0,
+      "mal_quar_or_def": 0,
+      "fb_rounds": 0,
+      "skipped_rounds": 0,
+      "final_f1": 0.48,
+      "final_fpr": 0.076667
+    },
+    {
+      "file": "seed42_m1-2_stealth_blend_a0p2_robust_tau_0p0.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 66,
+      "mal_quar": 80,
+      "mal_def": 78,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 11,
+      "skipped_rounds": 0,
+      "final_f1": 0.676976,
+      "final_fpr": 0.283333
+    },
+    {
+      "file": "seed42_m1-2_stealth_blend_a0p2_robust_tau_0p02.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 67,
+      "mal_quar": 80,
+      "mal_def": 78,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 12,
+      "skipped_rounds": 0,
+      "final_f1": 0.65764,
+      "final_fpr": 0.156667
+    },
+    {
+      "file": "seed42_m1-2_stealth_blend_a0p2_robust_tau_0p05.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 68,
+      "mal_quar": 80,
+      "mal_def": 78,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 26,
+      "skipped_rounds": 0,
+      "final_f1": 0.642276,
+      "final_fpr": 0.113333
+    },
+    {
+      "file": "seed42_m1-2_stealth_blend_a0p2_robust_tau_0p1.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 73,
+      "mal_quar": 80,
+      "mal_def": 78,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 26,
+      "skipped_rounds": 0,
+      "final_f1": 0.659004,
+      "final_fpr": 0.166667
+    },
+    {
+      "file": "seed42_m1-2_stealth_blend_a0p2_robust_tau_0p2.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 76,
+      "mal_quar": 80,
+      "mal_def": 78,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 36,
+      "skipped_rounds": 0,
+      "final_f1": 0.682657,
+      "final_fpr": 0.19
+    },
+    {
+      "file": "seed42_m1-2_stealth_blend_a0p2_robust_tau_neg0p2.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 21,
+      "mal_quar": 80,
+      "mal_def": 78,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 1,
+      "skipped_rounds": 1,
+      "final_f1": 0.670476,
+      "final_fpr": 0.163333
+    },
+    {
+      "file": "seed42_m1-2_stealth_blend_a0p35_no_robust.json",
+      "rounds": 40,
+      "mal_sel": 74,
+      "mal_rej": 0,
+      "hon_rej": 0,
+      "mal_quar": 0,
+      "mal_def": 0,
+      "mal_quar_or_def": 0,
+      "fb_rounds": 0,
+      "skipped_rounds": 0,
+      "final_f1": 0.647887,
+      "final_fpr": 0.12
+    },
+    {
+      "file": "seed42_m1-2_stealth_blend_a0p35_robust_tau_0p0.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 66,
+      "mal_quar": 80,
+      "mal_def": 78,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 11,
+      "skipped_rounds": 0,
+      "final_f1": 0.676976,
+      "final_fpr": 0.283333
+    },
+    {
+      "file": "seed42_m1-2_stealth_blend_a0p35_robust_tau_0p02.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 67,
+      "mal_quar": 80,
+      "mal_def": 78,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 12,
+      "skipped_rounds": 0,
+      "final_f1": 0.65764,
+      "final_fpr": 0.156667
+    },
+    {
+      "file": "seed42_m1-2_stealth_blend_a0p35_robust_tau_0p05.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 68,
+      "mal_quar": 80,
+      "mal_def": 78,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 26,
+      "skipped_rounds": 0,
+      "final_f1": 0.642276,
+      "final_fpr": 0.113333
+    },
+    {
+      "file": "seed42_m1-2_stealth_blend_a0p35_robust_tau_0p1.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 73,
+      "mal_quar": 80,
+      "mal_def": 78,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 26,
+      "skipped_rounds": 0,
+      "final_f1": 0.659004,
+      "final_fpr": 0.166667
+    },
+    {
+      "file": "seed42_m1-2_stealth_blend_a0p35_robust_tau_0p2.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 76,
+      "mal_quar": 80,
+      "mal_def": 78,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 36,
+      "skipped_rounds": 0,
+      "final_f1": 0.682657,
+      "final_fpr": 0.19
+    },
+    {
+      "file": "seed42_m1-2_stealth_blend_a0p35_robust_tau_neg0p2.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 21,
+      "mal_quar": 80,
+      "mal_def": 78,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 1,
+      "skipped_rounds": 1,
+      "final_f1": 0.670476,
+      "final_fpr": 0.163333
+    },
+    {
+      "file": "seed42_m1-2_stealth_blend_a0p5_no_robust.json",
+      "rounds": 40,
+      "mal_sel": 74,
+      "mal_rej": 0,
+      "hon_rej": 0,
+      "mal_quar": 0,
+      "mal_def": 0,
+      "mal_quar_or_def": 0,
+      "fb_rounds": 0,
+      "skipped_rounds": 0,
+      "final_f1": 0.0,
+      "final_fpr": 0.0
+    },
+    {
+      "file": "seed42_m1-2_stealth_blend_a0p5_robust_tau_0p0.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 66,
+      "mal_quar": 80,
+      "mal_def": 78,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 11,
+      "skipped_rounds": 0,
+      "final_f1": 0.676976,
+      "final_fpr": 0.283333
+    },
+    {
+      "file": "seed42_m1-2_stealth_blend_a0p5_robust_tau_0p02.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 67,
+      "mal_quar": 80,
+      "mal_def": 78,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 12,
+      "skipped_rounds": 0,
+      "final_f1": 0.65764,
+      "final_fpr": 0.156667
+    },
+    {
+      "file": "seed42_m1-2_stealth_blend_a0p5_robust_tau_0p05.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 68,
+      "mal_quar": 80,
+      "mal_def": 78,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 26,
+      "skipped_rounds": 0,
+      "final_f1": 0.642276,
+      "final_fpr": 0.113333
+    },
+    {
+      "file": "seed42_m1-2_stealth_blend_a0p5_robust_tau_0p1.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 73,
+      "mal_quar": 80,
+      "mal_def": 78,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 26,
+      "skipped_rounds": 0,
+      "final_f1": 0.659004,
+      "final_fpr": 0.166667
+    },
+    {
+      "file": "seed42_m1-2_stealth_blend_a0p5_robust_tau_0p2.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 76,
+      "mal_quar": 80,
+      "mal_def": 78,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 36,
+      "skipped_rounds": 0,
+      "final_f1": 0.682657,
+      "final_fpr": 0.19
+    },
+    {
+      "file": "seed42_m1-2_stealth_blend_a0p5_robust_tau_neg0p2.json",
+      "rounds": 40,
+      "mal_sel": 0,
+      "mal_rej": 0,
+      "hon_rej": 21,
+      "mal_quar": 80,
+      "mal_def": 78,
+      "mal_quar_or_def": 80,
+      "fb_rounds": 1,
+      "skipped_rounds": 1,
+      "final_f1": 0.670476,
+      "final_fpr": 0.163333
+    }
+  ],
+  "tau_0p0_vs_0p02_full_round_comparisons": [
+    {
+      "file_a": "seed123_m1-2_scaled_flip_s0p5_robust_tau_0p0.json",
+      "file_b": "seed123_m1-2_scaled_flip_s0p5_robust_tau_0p02.json",
+      "rounds_a": 40,
+      "rounds_b": 40,
+      "identical_all_rounds": false,
+      "first_diverge_round": 1,
+      "diff_rounds_count": 40,
+      "diverged_fields": [
+        "accepted_clients",
+        "cosine_fallback_used",
+        "cosine_similarity",
+        "effective_cosine_threshold",
+        "global_test_f1",
+        "global_test_fpr",
+        "rejected_clients",
+        "selected_clients",
+        "skipped_update"
+      ],
+      "sample_diffs": [
+        {
+          "round": 1,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 4,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 5,
+          "changes": [
+            {
+              "field": "accepted_clients",
+              "a": [
+                4,
+                5
+              ],
+              "b": [
+                4
+              ]
+            },
+            {
+              "field": "rejected_clients",
+              "a": [
+                0
+              ],
+              "b": [
+                0,
+                5
+              ]
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.58087,
+              "b": 0.587413
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.36,
+              "b": 0.346667
+            }
+          ]
+        },
+        {
+          "round": 6,
+          "changes": [
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "0": -0.111366,
+                "5": 0.094536,
+                "3": 0.02849
+              },
+              "b": {
+                "0": -0.105966,
+                "5": 0.109611,
+                "3": 0.052282
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.584615,
+              "b": 0.588015
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.226667,
+              "b": 0.256667
+            }
+          ]
+        },
+        {
+          "round": 7,
+          "changes": [
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "0": -0.06829,
+                "3": 0.080747,
+                "4": 0.140828
+              },
+              "b": {
+                "0": -0.03645,
+                "3": 0.14684,
+                "4": 0.17911
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.04684
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.573123,
+              "b": 0.546939
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.203333,
+              "b": 0.186667
+            }
+          ]
+        },
+        {
+          "round": 8,
+          "changes": [
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "0": 0.057179,
+                "4": 0.124595,
+                "5": 0.090799
+              },
+              "b": {
+                "0": 0.044173,
+                "4": 0.12329,
+                "5": 0.08777
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.606061,
+              "b": 0.614841
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.303333,
+              "b": 0.306667
+            }
+          ]
+        },
+        {
+          "round": 9,
+          "changes": [
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "0": -0.046966,
+                "5": 0.099187,
+                "3": 0.07233
+              },
+              "b": {
+                "0": -0.022418,
+                "5": 0.092348,
+                "3": 0.052451
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.58317,
+              "b": 0.590734
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.206667,
+              "b": 0.216667
+            }
+          ]
+        },
+        {
+          "round": 10,
+          "changes": [
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "0": -0.027383,
+                "3": 0.152978,
+                "4": 0.215096
+              },
+              "b": {
+                "0": -0.020826,
+                "3": 0.164494,
+                "4": 0.217149
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.028741,
+              "b": 0.059183
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.558333,
+              "b": 0.545064
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.153333,
+              "b": 0.13
+            }
+          ]
+        },
+        {
+          "round": 11,
+          "changes": [
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "0": 0.057071,
+                "4": 0.080217,
+                "5": 0.061795
+              },
+              "b": {
+                "0": 0.044632,
+                "4": 0.094675,
+                "5": 0.054722
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.577236,
+              "b": 0.563147
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.166667,
+              "b": 0.156667
+            }
+          ]
+        },
+        {
+          "round": 12,
+          "changes": [
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "0": -0.044011,
+                "5": 0.095081,
+                "3": 0.043856
+              },
+              "b": {
+                "0": -0.044536,
+                "5": 0.074582,
+                "3": 0.039004
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.598058,
+              "b": 0.588694
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.203333,
+              "b": 0.206667
+            }
+          ]
+        },
+        {
+          "round": 13,
+          "changes": [
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "0": -0.060215,
+                "3": 0.079726,
+                "4": 0.10601
+              },
+              "b": {
+                "0": -0.052142,
+                "3": 0.096311,
+                "4": 0.13
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.569647,
+              "b": 0.554371
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.146667,
+              "b": 0.13
+            }
+          ]
+        },
+        {
+          "round": 14,
+          "changes": [
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "0": 0.023508,
+                "4": 0.042675,
+                "5": 0.041252
+              },
+              "b": {
+                "0": 0.021467,
+                "4": 0.063839,
+                "5": 0.055336
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.558758,
+              "b": 0.552809
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.083333,
+              "b": 0.073333
+            }
+          ]
+        },
+        {
+          "round": 15,
+          "changes": [
+            {
+              "field": "accepted_clients",
+              "a": [
+                5,
+                3
+              ],
+              "b": [
+                5
+              ]
+            },
+            {
+              "field": "rejected_clients",
+              "a": [
+                0
+              ],
+              "b": [
+                0,
+                3
+              ]
+            },
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "0": -0.041776,
+                "5": 0.064531,
+                "3": 0.001154
+              },
+              "b": {
+                "0": -0.032749,
+                "5": 0.031411,
+                "3": 0.012586
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.563991,
+              "b": 0.541667
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.103333,
+              "b": 0.05
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file_a": "seed123_m1-2_scaled_flip_s2p0_robust_tau_0p0.json",
+      "file_b": "seed123_m1-2_scaled_flip_s2p0_robust_tau_0p02.json",
+      "rounds_a": 40,
+      "rounds_b": 40,
+      "identical_all_rounds": false,
+      "first_diverge_round": 1,
+      "diff_rounds_count": 40,
+      "diverged_fields": [
+        "accepted_clients",
+        "cosine_fallback_used",
+        "cosine_similarity",
+        "effective_cosine_threshold",
+        "global_test_f1",
+        "global_test_fpr",
+        "rejected_clients",
+        "selected_clients",
+        "skipped_update"
+      ],
+      "sample_diffs": [
+        {
+          "round": 1,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 4,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 5,
+          "changes": [
+            {
+              "field": "accepted_clients",
+              "a": [
+                4,
+                5
+              ],
+              "b": [
+                4
+              ]
+            },
+            {
+              "field": "rejected_clients",
+              "a": [
+                0
+              ],
+              "b": [
+                0,
+                5
+              ]
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.58087,
+              "b": 0.587413
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.36,
+              "b": 0.346667
+            }
+          ]
+        },
+        {
+          "round": 6,
+          "changes": [
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "0": -0.111366,
+                "5": 0.094536,
+                "3": 0.02849
+              },
+              "b": {
+                "0": -0.105966,
+                "5": 0.109611,
+                "3": 0.052282
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.584615,
+              "b": 0.588015
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.226667,
+              "b": 0.256667
+            }
+          ]
+        },
+        {
+          "round": 7,
+          "changes": [
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "0": -0.06829,
+                "3": 0.080747,
+                "4": 0.140828
+              },
+              "b": {
+                "0": -0.03645,
+                "3": 0.14684,
+                "4": 0.17911
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.04684
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.573123,
+              "b": 0.546939
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.203333,
+              "b": 0.186667
+            }
+          ]
+        },
+        {
+          "round": 8,
+          "changes": [
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "0": 0.057179,
+                "4": 0.124595,
+                "5": 0.090799
+              },
+              "b": {
+                "0": 0.044173,
+                "4": 0.12329,
+                "5": 0.08777
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.606061,
+              "b": 0.614841
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.303333,
+              "b": 0.306667
+            }
+          ]
+        },
+        {
+          "round": 9,
+          "changes": [
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "0": -0.046966,
+                "5": 0.099187,
+                "3": 0.07233
+              },
+              "b": {
+                "0": -0.022418,
+                "5": 0.092348,
+                "3": 0.052451
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.58317,
+              "b": 0.590734
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.206667,
+              "b": 0.216667
+            }
+          ]
+        },
+        {
+          "round": 10,
+          "changes": [
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "0": -0.027383,
+                "3": 0.152978,
+                "4": 0.215096
+              },
+              "b": {
+                "0": -0.020826,
+                "3": 0.164494,
+                "4": 0.217149
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.028741,
+              "b": 0.059183
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.558333,
+              "b": 0.545064
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.153333,
+              "b": 0.13
+            }
+          ]
+        },
+        {
+          "round": 11,
+          "changes": [
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "0": 0.057071,
+                "4": 0.080217,
+                "5": 0.061795
+              },
+              "b": {
+                "0": 0.044632,
+                "4": 0.094675,
+                "5": 0.054722
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.577236,
+              "b": 0.563147
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.166667,
+              "b": 0.156667
+            }
+          ]
+        },
+        {
+          "round": 12,
+          "changes": [
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "0": -0.044011,
+                "5": 0.095081,
+                "3": 0.043856
+              },
+              "b": {
+                "0": -0.044536,
+                "5": 0.074582,
+                "3": 0.039004
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.598058,
+              "b": 0.588694
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.203333,
+              "b": 0.206667
+            }
+          ]
+        },
+        {
+          "round": 13,
+          "changes": [
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "0": -0.060215,
+                "3": 0.079726,
+                "4": 0.10601
+              },
+              "b": {
+                "0": -0.052142,
+                "3": 0.096311,
+                "4": 0.13
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.569647,
+              "b": 0.554371
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.146667,
+              "b": 0.13
+            }
+          ]
+        },
+        {
+          "round": 14,
+          "changes": [
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "0": 0.023508,
+                "4": 0.042675,
+                "5": 0.041252
+              },
+              "b": {
+                "0": 0.021467,
+                "4": 0.063839,
+                "5": 0.055336
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.558758,
+              "b": 0.552809
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.083333,
+              "b": 0.073333
+            }
+          ]
+        },
+        {
+          "round": 15,
+          "changes": [
+            {
+              "field": "accepted_clients",
+              "a": [
+                5,
+                3
+              ],
+              "b": [
+                5
+              ]
+            },
+            {
+              "field": "rejected_clients",
+              "a": [
+                0
+              ],
+              "b": [
+                0,
+                3
+              ]
+            },
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "0": -0.041776,
+                "5": 0.064531,
+                "3": 0.001154
+              },
+              "b": {
+                "0": -0.032749,
+                "5": 0.031411,
+                "3": 0.012586
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.563991,
+              "b": 0.541667
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.103333,
+              "b": 0.05
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file_a": "seed123_m1-2_stealth_blend_a0p2_robust_tau_0p0.json",
+      "file_b": "seed123_m1-2_stealth_blend_a0p2_robust_tau_0p02.json",
+      "rounds_a": 40,
+      "rounds_b": 40,
+      "identical_all_rounds": false,
+      "first_diverge_round": 1,
+      "diff_rounds_count": 40,
+      "diverged_fields": [
+        "accepted_clients",
+        "cosine_fallback_used",
+        "cosine_similarity",
+        "effective_cosine_threshold",
+        "global_test_f1",
+        "global_test_fpr",
+        "rejected_clients",
+        "selected_clients",
+        "skipped_update"
+      ],
+      "sample_diffs": [
+        {
+          "round": 1,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 4,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 5,
+          "changes": [
+            {
+              "field": "accepted_clients",
+              "a": [
+                4,
+                5
+              ],
+              "b": [
+                4
+              ]
+            },
+            {
+              "field": "rejected_clients",
+              "a": [
+                0
+              ],
+              "b": [
+                0,
+                5
+              ]
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.58087,
+              "b": 0.587413
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.36,
+              "b": 0.346667
+            }
+          ]
+        },
+        {
+          "round": 6,
+          "changes": [
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "0": -0.111366,
+                "5": 0.094536,
+                "3": 0.02849
+              },
+              "b": {
+                "0": -0.105966,
+                "5": 0.109611,
+                "3": 0.052282
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.584615,
+              "b": 0.588015
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.226667,
+              "b": 0.256667
+            }
+          ]
+        },
+        {
+          "round": 7,
+          "changes": [
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "0": -0.06829,
+                "3": 0.080747,
+                "4": 0.140828
+              },
+              "b": {
+                "0": -0.03645,
+                "3": 0.14684,
+                "4": 0.17911
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.04684
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.573123,
+              "b": 0.546939
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.203333,
+              "b": 0.186667
+            }
+          ]
+        },
+        {
+          "round": 8,
+          "changes": [
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "0": 0.057179,
+                "4": 0.124595,
+                "5": 0.090799
+              },
+              "b": {
+                "0": 0.044173,
+                "4": 0.12329,
+                "5": 0.08777
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.606061,
+              "b": 0.614841
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.303333,
+              "b": 0.306667
+            }
+          ]
+        },
+        {
+          "round": 9,
+          "changes": [
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "0": -0.046966,
+                "5": 0.099187,
+                "3": 0.07233
+              },
+              "b": {
+                "0": -0.022418,
+                "5": 0.092348,
+                "3": 0.052451
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.58317,
+              "b": 0.590734
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.206667,
+              "b": 0.216667
+            }
+          ]
+        },
+        {
+          "round": 10,
+          "changes": [
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "0": -0.027383,
+                "3": 0.152978,
+                "4": 0.215096
+              },
+              "b": {
+                "0": -0.020826,
+                "3": 0.164494,
+                "4": 0.217149
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.028741,
+              "b": 0.059183
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.558333,
+              "b": 0.545064
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.153333,
+              "b": 0.13
+            }
+          ]
+        },
+        {
+          "round": 11,
+          "changes": [
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "0": 0.057071,
+                "4": 0.080217,
+                "5": 0.061795
+              },
+              "b": {
+                "0": 0.044632,
+                "4": 0.094675,
+                "5": 0.054722
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.577236,
+              "b": 0.563147
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.166667,
+              "b": 0.156667
+            }
+          ]
+        },
+        {
+          "round": 12,
+          "changes": [
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "0": -0.044011,
+                "5": 0.095081,
+                "3": 0.043856
+              },
+              "b": {
+                "0": -0.044536,
+                "5": 0.074582,
+                "3": 0.039004
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.598058,
+              "b": 0.588694
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.203333,
+              "b": 0.206667
+            }
+          ]
+        },
+        {
+          "round": 13,
+          "changes": [
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "0": -0.060215,
+                "3": 0.079726,
+                "4": 0.10601
+              },
+              "b": {
+                "0": -0.052142,
+                "3": 0.096311,
+                "4": 0.13
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.569647,
+              "b": 0.554371
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.146667,
+              "b": 0.13
+            }
+          ]
+        },
+        {
+          "round": 14,
+          "changes": [
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "0": 0.023508,
+                "4": 0.042675,
+                "5": 0.041252
+              },
+              "b": {
+                "0": 0.021467,
+                "4": 0.063839,
+                "5": 0.055336
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.558758,
+              "b": 0.552809
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.083333,
+              "b": 0.073333
+            }
+          ]
+        },
+        {
+          "round": 15,
+          "changes": [
+            {
+              "field": "accepted_clients",
+              "a": [
+                5,
+                3
+              ],
+              "b": [
+                5
+              ]
+            },
+            {
+              "field": "rejected_clients",
+              "a": [
+                0
+              ],
+              "b": [
+                0,
+                3
+              ]
+            },
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "0": -0.041776,
+                "5": 0.064531,
+                "3": 0.001154
+              },
+              "b": {
+                "0": -0.032749,
+                "5": 0.031411,
+                "3": 0.012586
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.563991,
+              "b": 0.541667
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.103333,
+              "b": 0.05
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file_a": "seed123_m1-2_stealth_blend_a0p35_robust_tau_0p0.json",
+      "file_b": "seed123_m1-2_stealth_blend_a0p35_robust_tau_0p02.json",
+      "rounds_a": 40,
+      "rounds_b": 40,
+      "identical_all_rounds": false,
+      "first_diverge_round": 1,
+      "diff_rounds_count": 40,
+      "diverged_fields": [
+        "accepted_clients",
+        "cosine_fallback_used",
+        "cosine_similarity",
+        "effective_cosine_threshold",
+        "global_test_f1",
+        "global_test_fpr",
+        "rejected_clients",
+        "selected_clients",
+        "skipped_update"
+      ],
+      "sample_diffs": [
+        {
+          "round": 1,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 4,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 5,
+          "changes": [
+            {
+              "field": "accepted_clients",
+              "a": [
+                4,
+                5
+              ],
+              "b": [
+                4
+              ]
+            },
+            {
+              "field": "rejected_clients",
+              "a": [
+                0
+              ],
+              "b": [
+                0,
+                5
+              ]
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.58087,
+              "b": 0.587413
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.36,
+              "b": 0.346667
+            }
+          ]
+        },
+        {
+          "round": 6,
+          "changes": [
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "0": -0.111366,
+                "5": 0.094536,
+                "3": 0.02849
+              },
+              "b": {
+                "0": -0.105966,
+                "5": 0.109611,
+                "3": 0.052282
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.584615,
+              "b": 0.588015
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.226667,
+              "b": 0.256667
+            }
+          ]
+        },
+        {
+          "round": 7,
+          "changes": [
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "0": -0.06829,
+                "3": 0.080747,
+                "4": 0.140828
+              },
+              "b": {
+                "0": -0.03645,
+                "3": 0.14684,
+                "4": 0.17911
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.04684
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.573123,
+              "b": 0.546939
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.203333,
+              "b": 0.186667
+            }
+          ]
+        },
+        {
+          "round": 8,
+          "changes": [
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "0": 0.057179,
+                "4": 0.124595,
+                "5": 0.090799
+              },
+              "b": {
+                "0": 0.044173,
+                "4": 0.12329,
+                "5": 0.08777
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.606061,
+              "b": 0.614841
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.303333,
+              "b": 0.306667
+            }
+          ]
+        },
+        {
+          "round": 9,
+          "changes": [
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "0": -0.046966,
+                "5": 0.099187,
+                "3": 0.07233
+              },
+              "b": {
+                "0": -0.022418,
+                "5": 0.092348,
+                "3": 0.052451
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.58317,
+              "b": 0.590734
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.206667,
+              "b": 0.216667
+            }
+          ]
+        },
+        {
+          "round": 10,
+          "changes": [
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "0": -0.027383,
+                "3": 0.152978,
+                "4": 0.215096
+              },
+              "b": {
+                "0": -0.020826,
+                "3": 0.164494,
+                "4": 0.217149
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.028741,
+              "b": 0.059183
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.558333,
+              "b": 0.545064
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.153333,
+              "b": 0.13
+            }
+          ]
+        },
+        {
+          "round": 11,
+          "changes": [
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "0": 0.057071,
+                "4": 0.080217,
+                "5": 0.061795
+              },
+              "b": {
+                "0": 0.044632,
+                "4": 0.094675,
+                "5": 0.054722
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.577236,
+              "b": 0.563147
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.166667,
+              "b": 0.156667
+            }
+          ]
+        },
+        {
+          "round": 12,
+          "changes": [
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "0": -0.044011,
+                "5": 0.095081,
+                "3": 0.043856
+              },
+              "b": {
+                "0": -0.044536,
+                "5": 0.074582,
+                "3": 0.039004
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.598058,
+              "b": 0.588694
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.203333,
+              "b": 0.206667
+            }
+          ]
+        },
+        {
+          "round": 13,
+          "changes": [
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "0": -0.060215,
+                "3": 0.079726,
+                "4": 0.10601
+              },
+              "b": {
+                "0": -0.052142,
+                "3": 0.096311,
+                "4": 0.13
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.569647,
+              "b": 0.554371
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.146667,
+              "b": 0.13
+            }
+          ]
+        },
+        {
+          "round": 14,
+          "changes": [
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "0": 0.023508,
+                "4": 0.042675,
+                "5": 0.041252
+              },
+              "b": {
+                "0": 0.021467,
+                "4": 0.063839,
+                "5": 0.055336
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.558758,
+              "b": 0.552809
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.083333,
+              "b": 0.073333
+            }
+          ]
+        },
+        {
+          "round": 15,
+          "changes": [
+            {
+              "field": "accepted_clients",
+              "a": [
+                5,
+                3
+              ],
+              "b": [
+                5
+              ]
+            },
+            {
+              "field": "rejected_clients",
+              "a": [
+                0
+              ],
+              "b": [
+                0,
+                3
+              ]
+            },
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "0": -0.041776,
+                "5": 0.064531,
+                "3": 0.001154
+              },
+              "b": {
+                "0": -0.032749,
+                "5": 0.031411,
+                "3": 0.012586
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.563991,
+              "b": 0.541667
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.103333,
+              "b": 0.05
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file_a": "seed123_m1-2_stealth_blend_a0p5_robust_tau_0p0.json",
+      "file_b": "seed123_m1-2_stealth_blend_a0p5_robust_tau_0p02.json",
+      "rounds_a": 40,
+      "rounds_b": 40,
+      "identical_all_rounds": false,
+      "first_diverge_round": 1,
+      "diff_rounds_count": 40,
+      "diverged_fields": [
+        "accepted_clients",
+        "cosine_fallback_used",
+        "cosine_similarity",
+        "effective_cosine_threshold",
+        "global_test_f1",
+        "global_test_fpr",
+        "rejected_clients",
+        "selected_clients",
+        "skipped_update"
+      ],
+      "sample_diffs": [
+        {
+          "round": 1,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 4,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 5,
+          "changes": [
+            {
+              "field": "accepted_clients",
+              "a": [
+                4,
+                5
+              ],
+              "b": [
+                4
+              ]
+            },
+            {
+              "field": "rejected_clients",
+              "a": [
+                0
+              ],
+              "b": [
+                0,
+                5
+              ]
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.58087,
+              "b": 0.587413
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.36,
+              "b": 0.346667
+            }
+          ]
+        },
+        {
+          "round": 6,
+          "changes": [
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "0": -0.111366,
+                "5": 0.094536,
+                "3": 0.02849
+              },
+              "b": {
+                "0": -0.105966,
+                "5": 0.109611,
+                "3": 0.052282
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.584615,
+              "b": 0.588015
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.226667,
+              "b": 0.256667
+            }
+          ]
+        },
+        {
+          "round": 7,
+          "changes": [
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "0": -0.06829,
+                "3": 0.080747,
+                "4": 0.140828
+              },
+              "b": {
+                "0": -0.03645,
+                "3": 0.14684,
+                "4": 0.17911
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.04684
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.573123,
+              "b": 0.546939
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.203333,
+              "b": 0.186667
+            }
+          ]
+        },
+        {
+          "round": 8,
+          "changes": [
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "0": 0.057179,
+                "4": 0.124595,
+                "5": 0.090799
+              },
+              "b": {
+                "0": 0.044173,
+                "4": 0.12329,
+                "5": 0.08777
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.606061,
+              "b": 0.614841
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.303333,
+              "b": 0.306667
+            }
+          ]
+        },
+        {
+          "round": 9,
+          "changes": [
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "0": -0.046966,
+                "5": 0.099187,
+                "3": 0.07233
+              },
+              "b": {
+                "0": -0.022418,
+                "5": 0.092348,
+                "3": 0.052451
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.58317,
+              "b": 0.590734
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.206667,
+              "b": 0.216667
+            }
+          ]
+        },
+        {
+          "round": 10,
+          "changes": [
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "0": -0.027383,
+                "3": 0.152978,
+                "4": 0.215096
+              },
+              "b": {
+                "0": -0.020826,
+                "3": 0.164494,
+                "4": 0.217149
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.028741,
+              "b": 0.059183
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.558333,
+              "b": 0.545064
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.153333,
+              "b": 0.13
+            }
+          ]
+        },
+        {
+          "round": 11,
+          "changes": [
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "0": 0.057071,
+                "4": 0.080217,
+                "5": 0.061795
+              },
+              "b": {
+                "0": 0.044632,
+                "4": 0.094675,
+                "5": 0.054722
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.577236,
+              "b": 0.563147
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.166667,
+              "b": 0.156667
+            }
+          ]
+        },
+        {
+          "round": 12,
+          "changes": [
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "0": -0.044011,
+                "5": 0.095081,
+                "3": 0.043856
+              },
+              "b": {
+                "0": -0.044536,
+                "5": 0.074582,
+                "3": 0.039004
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.598058,
+              "b": 0.588694
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.203333,
+              "b": 0.206667
+            }
+          ]
+        },
+        {
+          "round": 13,
+          "changes": [
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "0": -0.060215,
+                "3": 0.079726,
+                "4": 0.10601
+              },
+              "b": {
+                "0": -0.052142,
+                "3": 0.096311,
+                "4": 0.13
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.569647,
+              "b": 0.554371
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.146667,
+              "b": 0.13
+            }
+          ]
+        },
+        {
+          "round": 14,
+          "changes": [
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "0": 0.023508,
+                "4": 0.042675,
+                "5": 0.041252
+              },
+              "b": {
+                "0": 0.021467,
+                "4": 0.063839,
+                "5": 0.055336
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.558758,
+              "b": 0.552809
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.083333,
+              "b": 0.073333
+            }
+          ]
+        },
+        {
+          "round": 15,
+          "changes": [
+            {
+              "field": "accepted_clients",
+              "a": [
+                5,
+                3
+              ],
+              "b": [
+                5
+              ]
+            },
+            {
+              "field": "rejected_clients",
+              "a": [
+                0
+              ],
+              "b": [
+                0,
+                3
+              ]
+            },
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "0": -0.041776,
+                "5": 0.064531,
+                "3": 0.001154
+              },
+              "b": {
+                "0": -0.032749,
+                "5": 0.031411,
+                "3": 0.012586
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.563991,
+              "b": 0.541667
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.103333,
+              "b": 0.05
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file_a": "seed2026_m1-2_scaled_flip_s0p5_robust_tau_0p0.json",
+      "file_b": "seed2026_m1-2_scaled_flip_s0p5_robust_tau_0p02.json",
+      "rounds_a": 40,
+      "rounds_b": 40,
+      "identical_all_rounds": false,
+      "first_diverge_round": 1,
+      "diff_rounds_count": 40,
+      "diverged_fields": [
+        "accepted_clients",
+        "cosine_fallback_used",
+        "cosine_similarity",
+        "effective_cosine_threshold",
+        "global_test_f1",
+        "global_test_fpr",
+        "rejected_clients",
+        "selected_clients",
+        "skipped_update"
+      ],
+      "sample_diffs": [
+        {
+          "round": 1,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "cosine_fallback_used",
+              "a": false,
+              "b": true
+            }
+          ]
+        },
+        {
+          "round": 4,
+          "changes": [
+            {
+              "field": "accepted_clients",
+              "a": [
+                3,
+                5,
+                4
+              ],
+              "b": [
+                4
+              ]
+            },
+            {
+              "field": "rejected_clients",
+              "a": [],
+              "b": [
+                3,
+                5
+              ]
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.665174,
+              "b": 0.663584
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.986667,
+              "b": 0.926667
+            }
+          ]
+        },
+        {
+          "round": 5,
+          "changes": [
+            {
+              "field": "selected_clients",
+              "a": [
+                3,
+                4,
+                0
+              ],
+              "b": [
+                3,
+                4,
+                5
+              ]
+            },
+            {
+              "field": "accepted_clients",
+              "a": [
+                3,
+                4,
+                0
+              ],
+              "b": [
+                3,
+                4,
+                5
+              ]
+            },
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "3": 0.146815,
+                "4": 0.286588,
+                "0": 0.220219
+              },
+              "b": {
+                "3": 0.022266,
+                "4": 0.127617,
+                "5": 0.074944
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.087481,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.673611,
+              "b": 0.680905
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.273333,
+              "b": 0.75
+            }
+          ]
+        },
+        {
+          "round": 6,
+          "changes": [
+            {
+              "field": "selected_clients",
+              "a": [
+                3,
+                5,
+                4
+              ],
+              "b": [
+                0,
+                3,
+                5
+              ]
+            },
+            {
+              "field": "accepted_clients",
+              "a": [
+                5,
+                4
+              ],
+              "b": [
+                0
+              ]
+            },
+            {
+              "field": "rejected_clients",
+              "a": [
+                3
+              ],
+              "b": [
+                3,
+                5
+              ]
+            },
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "3": -0.009945,
+                "5": 0.050748,
+                "4": 0.123148
+              },
+              "b": {
+                "0": -0.004544,
+                "3": -0.018663,
+                "5": -0.049367
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "cosine_fallback_used",
+              "a": false,
+              "b": true
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.683284,
+              "b": 0.639626
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.496667,
+              "b": 0.453333
+            }
+          ]
+        },
+        {
+          "round": 7,
+          "changes": [
+            {
+              "field": "selected_clients",
+              "a": [
+                0,
+                3,
+                4
+              ],
+              "b": [
+                3,
+                5,
+                0
+              ]
+            },
+            {
+              "field": "accepted_clients",
+              "a": [
+                0,
+                3,
+                4
+              ],
+              "b": [
+                3,
+                5,
+                0
+              ]
+            },
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "0": 0.198072,
+                "3": 0.108741,
+                "4": 0.189891
+              },
+              "b": {
+                "3": 0.049581,
+                "5": 0.064057,
+                "0": 0.045551
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.089891,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.607438,
+              "b": 0.680412
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.123333,
+              "b": 0.706667
+            }
+          ]
+        },
+        {
+          "round": 8,
+          "changes": [
+            {
+              "field": "selected_clients",
+              "a": [
+                3,
+                5,
+                4
+              ],
+              "b": [
+                3,
+                4,
+                5
+              ]
+            },
+            {
+              "field": "accepted_clients",
+              "a": [
+                5,
+                4
+              ],
+              "b": [
+                3,
+                4,
+                5
+              ]
+            },
+            {
+              "field": "rejected_clients",
+              "a": [
+                3
+              ],
+              "b": []
+            },
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "3": -0.002904,
+                "5": 0.078364,
+                "4": 0.192354
+              },
+              "b": {
+                "3": 0.065129,
+                "4": 0.175031,
+                "5": 0.03699
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.683403,
+              "b": 0.671851
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.573333,
+              "b": 0.423333
+            }
+          ]
+        },
+        {
+          "round": 9,
+          "changes": [
+            {
+              "field": "selected_clients",
+              "a": [
+                0,
+                3,
+                4
+              ],
+              "b": [
+                3,
+                5,
+                0
+              ]
+            },
+            {
+              "field": "accepted_clients",
+              "a": [
+                0,
+                4
+              ],
+              "b": [
+                0
+              ]
+            },
+            {
+              "field": "rejected_clients",
+              "a": [
+                3
+              ],
+              "b": [
+                3,
+                5
+              ]
+            },
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "0": 0.198976,
+                "3": -0.012871,
+                "4": 0.239271
+              },
+              "b": {
+                "3": -0.12791,
+                "5": -0.169008,
+                "0": -0.005726
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.098976,
+              "b": 0.02
+            },
+            {
+              "field": "cosine_fallback_used",
+              "a": false,
+              "b": true
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.308123,
+              "b": 0.527273
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.006667,
+              "b": 0.08
+            }
+          ]
+        },
+        {
+          "round": 10,
+          "changes": [
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "3": 0.144925,
+                "5": 0.23322,
+                "4": 0.276903
+              },
+              "b": {
+                "3": 0.134435,
+                "5": 0.122552,
+                "4": 0.294755
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.13322,
+              "b": 0.034435
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.54382,
+              "b": 0.676017
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.08,
+              "b": 0.573333
+            }
+          ]
+        },
+        {
+          "round": 11,
+          "changes": [
+            {
+              "field": "selected_clients",
+              "a": [
+                0,
+                3,
+                4
+              ],
+              "b": [
+                3,
+                4,
+                0
+              ]
+            },
+            {
+              "field": "accepted_clients",
+              "a": [
+                0,
+                4
+              ],
+              "b": [
+                4,
+                0
+              ]
+            },
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "0": 0.157297,
+                "3": 0.056117,
+                "4": 0.169264
+              },
+              "b": {
+                "3": -0.02125,
+                "4": 0.297019,
+                "0": 0.172583
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.057297,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.52093,
+              "b": 0.32967
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.06,
+              "b": 0.013333
+            }
+          ]
+        },
+        {
+          "round": 12,
+          "changes": [
+            {
+              "field": "selected_clients",
+              "a": [
+                3,
+                5,
+                0
+              ],
+              "b": [
+                3,
+                5,
+                4
+              ]
+            },
+            {
+              "field": "accepted_clients",
+              "a": [
+                0
+              ],
+              "b": [
+                5,
+                4
+              ]
+            },
+            {
+              "field": "rejected_clients",
+              "a": [
+                3,
+                5
+              ],
+              "b": [
+                3
+              ]
+            },
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "3": -0.036645,
+                "5": -0.050271,
+                "0": -0.028845
+              },
+              "b": {
+                "3": 0.073618,
+                "5": 0.184677,
+                "4": 0.220325
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.084677
+            },
+            {
+              "field": "cosine_fallback_used",
+              "a": true,
+              "b": false
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.56,
+              "b": 0.607803
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.08,
+              "b": 0.13
+            }
+          ]
+        },
+        {
+          "round": 13,
+          "changes": [
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "3": 0.004635,
+                "0": 0.009948,
+                "4": 0.022379
+              },
+              "b": {
+                "3": 0.036119,
+                "0": 0.111007,
+                "4": 0.183956
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.438903,
+              "b": 0.574561
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.043333,
+              "b": 0.083333
+            }
+          ]
+        },
+        {
+          "round": 14,
+          "changes": [
+            {
+              "field": "selected_clients",
+              "a": [
+                3,
+                5,
+                4
+              ],
+              "b": [
+                3,
+                4,
+                5
+              ]
+            },
+            {
+              "field": "accepted_clients",
+              "a": [
+                5,
+                4
+              ],
+              "b": [
+                4,
+                5
+              ]
+            },
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "3": -0.047792,
+                "5": 0.019153,
+                "4": 0.051205
+              },
+              "b": {
+                "3": 0.015135,
+                "4": 0.128893,
+                "5": 0.052717
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.479616,
+              "b": 0.53303
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.056667,
+              "b": 0.073333
+            }
+          ]
+        },
+        {
+          "round": 15,
+          "changes": [
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "3": -0.041906,
+                "5": -0.086756,
+                "0": -0.072512
+              },
+              "b": {
+                "3": -0.046907,
+                "5": -0.09647,
+                "0": -0.125394
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.594017,
+              "b": 0.574561
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.096667,
+              "b": 0.083333
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file_a": "seed2026_m1-2_scaled_flip_s2p0_robust_tau_0p0.json",
+      "file_b": "seed2026_m1-2_scaled_flip_s2p0_robust_tau_0p02.json",
+      "rounds_a": 40,
+      "rounds_b": 40,
+      "identical_all_rounds": false,
+      "first_diverge_round": 1,
+      "diff_rounds_count": 40,
+      "diverged_fields": [
+        "accepted_clients",
+        "cosine_fallback_used",
+        "cosine_similarity",
+        "effective_cosine_threshold",
+        "global_test_f1",
+        "global_test_fpr",
+        "rejected_clients",
+        "selected_clients",
+        "skipped_update"
+      ],
+      "sample_diffs": [
+        {
+          "round": 1,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "cosine_fallback_used",
+              "a": false,
+              "b": true
+            }
+          ]
+        },
+        {
+          "round": 4,
+          "changes": [
+            {
+              "field": "accepted_clients",
+              "a": [
+                3,
+                5,
+                4
+              ],
+              "b": [
+                4
+              ]
+            },
+            {
+              "field": "rejected_clients",
+              "a": [],
+              "b": [
+                3,
+                5
+              ]
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.665174,
+              "b": 0.663584
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.986667,
+              "b": 0.926667
+            }
+          ]
+        },
+        {
+          "round": 5,
+          "changes": [
+            {
+              "field": "selected_clients",
+              "a": [
+                3,
+                4,
+                0
+              ],
+              "b": [
+                3,
+                4,
+                5
+              ]
+            },
+            {
+              "field": "accepted_clients",
+              "a": [
+                3,
+                4,
+                0
+              ],
+              "b": [
+                3,
+                4,
+                5
+              ]
+            },
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "3": 0.146815,
+                "4": 0.286588,
+                "0": 0.220219
+              },
+              "b": {
+                "3": 0.022266,
+                "4": 0.127617,
+                "5": 0.074944
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.087481,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.673611,
+              "b": 0.680905
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.273333,
+              "b": 0.75
+            }
+          ]
+        },
+        {
+          "round": 6,
+          "changes": [
+            {
+              "field": "selected_clients",
+              "a": [
+                3,
+                5,
+                4
+              ],
+              "b": [
+                0,
+                3,
+                5
+              ]
+            },
+            {
+              "field": "accepted_clients",
+              "a": [
+                5,
+                4
+              ],
+              "b": [
+                0
+              ]
+            },
+            {
+              "field": "rejected_clients",
+              "a": [
+                3
+              ],
+              "b": [
+                3,
+                5
+              ]
+            },
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "3": -0.009945,
+                "5": 0.050748,
+                "4": 0.123148
+              },
+              "b": {
+                "0": -0.004544,
+                "3": -0.018663,
+                "5": -0.049367
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "cosine_fallback_used",
+              "a": false,
+              "b": true
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.683284,
+              "b": 0.639626
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.496667,
+              "b": 0.453333
+            }
+          ]
+        },
+        {
+          "round": 7,
+          "changes": [
+            {
+              "field": "selected_clients",
+              "a": [
+                0,
+                3,
+                4
+              ],
+              "b": [
+                3,
+                5,
+                0
+              ]
+            },
+            {
+              "field": "accepted_clients",
+              "a": [
+                0,
+                3,
+                4
+              ],
+              "b": [
+                3,
+                5,
+                0
+              ]
+            },
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "0": 0.198072,
+                "3": 0.108741,
+                "4": 0.189891
+              },
+              "b": {
+                "3": 0.049581,
+                "5": 0.064057,
+                "0": 0.045551
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.089891,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.607438,
+              "b": 0.680412
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.123333,
+              "b": 0.706667
+            }
+          ]
+        },
+        {
+          "round": 8,
+          "changes": [
+            {
+              "field": "selected_clients",
+              "a": [
+                3,
+                5,
+                4
+              ],
+              "b": [
+                3,
+                4,
+                5
+              ]
+            },
+            {
+              "field": "accepted_clients",
+              "a": [
+                5,
+                4
+              ],
+              "b": [
+                3,
+                4,
+                5
+              ]
+            },
+            {
+              "field": "rejected_clients",
+              "a": [
+                3
+              ],
+              "b": []
+            },
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "3": -0.002904,
+                "5": 0.078364,
+                "4": 0.192354
+              },
+              "b": {
+                "3": 0.065129,
+                "4": 0.175031,
+                "5": 0.03699
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.683403,
+              "b": 0.671851
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.573333,
+              "b": 0.423333
+            }
+          ]
+        },
+        {
+          "round": 9,
+          "changes": [
+            {
+              "field": "selected_clients",
+              "a": [
+                0,
+                3,
+                4
+              ],
+              "b": [
+                3,
+                5,
+                0
+              ]
+            },
+            {
+              "field": "accepted_clients",
+              "a": [
+                0,
+                4
+              ],
+              "b": [
+                0
+              ]
+            },
+            {
+              "field": "rejected_clients",
+              "a": [
+                3
+              ],
+              "b": [
+                3,
+                5
+              ]
+            },
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "0": 0.198976,
+                "3": -0.012871,
+                "4": 0.239271
+              },
+              "b": {
+                "3": -0.12791,
+                "5": -0.169008,
+                "0": -0.005726
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.098976,
+              "b": 0.02
+            },
+            {
+              "field": "cosine_fallback_used",
+              "a": false,
+              "b": true
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.308123,
+              "b": 0.527273
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.006667,
+              "b": 0.08
+            }
+          ]
+        },
+        {
+          "round": 10,
+          "changes": [
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "3": 0.144925,
+                "5": 0.23322,
+                "4": 0.276903
+              },
+              "b": {
+                "3": 0.134435,
+                "5": 0.122552,
+                "4": 0.294755
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.13322,
+              "b": 0.034435
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.54382,
+              "b": 0.676017
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.08,
+              "b": 0.573333
+            }
+          ]
+        },
+        {
+          "round": 11,
+          "changes": [
+            {
+              "field": "selected_clients",
+              "a": [
+                0,
+                3,
+                4
+              ],
+              "b": [
+                3,
+                4,
+                0
+              ]
+            },
+            {
+              "field": "accepted_clients",
+              "a": [
+                0,
+                4
+              ],
+              "b": [
+                4,
+                0
+              ]
+            },
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "0": 0.157297,
+                "3": 0.056117,
+                "4": 0.169264
+              },
+              "b": {
+                "3": -0.02125,
+                "4": 0.297019,
+                "0": 0.172583
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.057297,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.52093,
+              "b": 0.32967
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.06,
+              "b": 0.013333
+            }
+          ]
+        },
+        {
+          "round": 12,
+          "changes": [
+            {
+              "field": "selected_clients",
+              "a": [
+                3,
+                5,
+                0
+              ],
+              "b": [
+                3,
+                5,
+                4
+              ]
+            },
+            {
+              "field": "accepted_clients",
+              "a": [
+                0
+              ],
+              "b": [
+                5,
+                4
+              ]
+            },
+            {
+              "field": "rejected_clients",
+              "a": [
+                3,
+                5
+              ],
+              "b": [
+                3
+              ]
+            },
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "3": -0.036645,
+                "5": -0.050271,
+                "0": -0.028845
+              },
+              "b": {
+                "3": 0.073618,
+                "5": 0.184677,
+                "4": 0.220325
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.084677
+            },
+            {
+              "field": "cosine_fallback_used",
+              "a": true,
+              "b": false
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.56,
+              "b": 0.607803
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.08,
+              "b": 0.13
+            }
+          ]
+        },
+        {
+          "round": 13,
+          "changes": [
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "3": 0.004635,
+                "0": 0.009948,
+                "4": 0.022379
+              },
+              "b": {
+                "3": 0.036119,
+                "0": 0.111007,
+                "4": 0.183956
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.438903,
+              "b": 0.574561
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.043333,
+              "b": 0.083333
+            }
+          ]
+        },
+        {
+          "round": 14,
+          "changes": [
+            {
+              "field": "selected_clients",
+              "a": [
+                3,
+                5,
+                4
+              ],
+              "b": [
+                3,
+                4,
+                5
+              ]
+            },
+            {
+              "field": "accepted_clients",
+              "a": [
+                5,
+                4
+              ],
+              "b": [
+                4,
+                5
+              ]
+            },
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "3": -0.047792,
+                "5": 0.019153,
+                "4": 0.051205
+              },
+              "b": {
+                "3": 0.015135,
+                "4": 0.128893,
+                "5": 0.052717
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.479616,
+              "b": 0.53303
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.056667,
+              "b": 0.073333
+            }
+          ]
+        },
+        {
+          "round": 15,
+          "changes": [
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "3": -0.041906,
+                "5": -0.086756,
+                "0": -0.072512
+              },
+              "b": {
+                "3": -0.046907,
+                "5": -0.09647,
+                "0": -0.125394
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.594017,
+              "b": 0.574561
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.096667,
+              "b": 0.083333
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file_a": "seed2026_m1-2_stealth_blend_a0p2_robust_tau_0p0.json",
+      "file_b": "seed2026_m1-2_stealth_blend_a0p2_robust_tau_0p02.json",
+      "rounds_a": 40,
+      "rounds_b": 40,
+      "identical_all_rounds": false,
+      "first_diverge_round": 1,
+      "diff_rounds_count": 40,
+      "diverged_fields": [
+        "accepted_clients",
+        "cosine_fallback_used",
+        "cosine_similarity",
+        "effective_cosine_threshold",
+        "global_test_f1",
+        "global_test_fpr",
+        "rejected_clients",
+        "selected_clients",
+        "skipped_update"
+      ],
+      "sample_diffs": [
+        {
+          "round": 1,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "cosine_fallback_used",
+              "a": false,
+              "b": true
+            }
+          ]
+        },
+        {
+          "round": 4,
+          "changes": [
+            {
+              "field": "accepted_clients",
+              "a": [
+                3,
+                5,
+                4
+              ],
+              "b": [
+                4
+              ]
+            },
+            {
+              "field": "rejected_clients",
+              "a": [],
+              "b": [
+                3,
+                5
+              ]
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.665174,
+              "b": 0.663584
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.986667,
+              "b": 0.926667
+            }
+          ]
+        },
+        {
+          "round": 5,
+          "changes": [
+            {
+              "field": "selected_clients",
+              "a": [
+                3,
+                4,
+                0
+              ],
+              "b": [
+                3,
+                4,
+                5
+              ]
+            },
+            {
+              "field": "accepted_clients",
+              "a": [
+                3,
+                4,
+                0
+              ],
+              "b": [
+                3,
+                4,
+                5
+              ]
+            },
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "3": 0.146815,
+                "4": 0.286588,
+                "0": 0.220219
+              },
+              "b": {
+                "3": 0.022266,
+                "4": 0.127617,
+                "5": 0.074944
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.087481,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.673611,
+              "b": 0.680905
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.273333,
+              "b": 0.75
+            }
+          ]
+        },
+        {
+          "round": 6,
+          "changes": [
+            {
+              "field": "selected_clients",
+              "a": [
+                3,
+                5,
+                4
+              ],
+              "b": [
+                0,
+                3,
+                5
+              ]
+            },
+            {
+              "field": "accepted_clients",
+              "a": [
+                5,
+                4
+              ],
+              "b": [
+                0
+              ]
+            },
+            {
+              "field": "rejected_clients",
+              "a": [
+                3
+              ],
+              "b": [
+                3,
+                5
+              ]
+            },
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "3": -0.009945,
+                "5": 0.050748,
+                "4": 0.123148
+              },
+              "b": {
+                "0": -0.004544,
+                "3": -0.018663,
+                "5": -0.049367
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "cosine_fallback_used",
+              "a": false,
+              "b": true
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.683284,
+              "b": 0.639626
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.496667,
+              "b": 0.453333
+            }
+          ]
+        },
+        {
+          "round": 7,
+          "changes": [
+            {
+              "field": "selected_clients",
+              "a": [
+                0,
+                3,
+                4
+              ],
+              "b": [
+                3,
+                5,
+                0
+              ]
+            },
+            {
+              "field": "accepted_clients",
+              "a": [
+                0,
+                3,
+                4
+              ],
+              "b": [
+                3,
+                5,
+                0
+              ]
+            },
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "0": 0.198072,
+                "3": 0.108741,
+                "4": 0.189891
+              },
+              "b": {
+                "3": 0.049581,
+                "5": 0.064057,
+                "0": 0.045551
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.089891,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.607438,
+              "b": 0.680412
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.123333,
+              "b": 0.706667
+            }
+          ]
+        },
+        {
+          "round": 8,
+          "changes": [
+            {
+              "field": "selected_clients",
+              "a": [
+                3,
+                5,
+                4
+              ],
+              "b": [
+                3,
+                4,
+                5
+              ]
+            },
+            {
+              "field": "accepted_clients",
+              "a": [
+                5,
+                4
+              ],
+              "b": [
+                3,
+                4,
+                5
+              ]
+            },
+            {
+              "field": "rejected_clients",
+              "a": [
+                3
+              ],
+              "b": []
+            },
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "3": -0.002904,
+                "5": 0.078364,
+                "4": 0.192354
+              },
+              "b": {
+                "3": 0.065129,
+                "4": 0.175031,
+                "5": 0.03699
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.683403,
+              "b": 0.671851
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.573333,
+              "b": 0.423333
+            }
+          ]
+        },
+        {
+          "round": 9,
+          "changes": [
+            {
+              "field": "selected_clients",
+              "a": [
+                0,
+                3,
+                4
+              ],
+              "b": [
+                3,
+                5,
+                0
+              ]
+            },
+            {
+              "field": "accepted_clients",
+              "a": [
+                0,
+                4
+              ],
+              "b": [
+                0
+              ]
+            },
+            {
+              "field": "rejected_clients",
+              "a": [
+                3
+              ],
+              "b": [
+                3,
+                5
+              ]
+            },
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "0": 0.198976,
+                "3": -0.012871,
+                "4": 0.239271
+              },
+              "b": {
+                "3": -0.12791,
+                "5": -0.169008,
+                "0": -0.005726
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.098976,
+              "b": 0.02
+            },
+            {
+              "field": "cosine_fallback_used",
+              "a": false,
+              "b": true
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.308123,
+              "b": 0.527273
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.006667,
+              "b": 0.08
+            }
+          ]
+        },
+        {
+          "round": 10,
+          "changes": [
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "3": 0.144925,
+                "5": 0.23322,
+                "4": 0.276903
+              },
+              "b": {
+                "3": 0.134435,
+                "5": 0.122552,
+                "4": 0.294755
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.13322,
+              "b": 0.034435
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.54382,
+              "b": 0.676017
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.08,
+              "b": 0.573333
+            }
+          ]
+        },
+        {
+          "round": 11,
+          "changes": [
+            {
+              "field": "selected_clients",
+              "a": [
+                0,
+                3,
+                4
+              ],
+              "b": [
+                3,
+                4,
+                0
+              ]
+            },
+            {
+              "field": "accepted_clients",
+              "a": [
+                0,
+                4
+              ],
+              "b": [
+                4,
+                0
+              ]
+            },
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "0": 0.157297,
+                "3": 0.056117,
+                "4": 0.169264
+              },
+              "b": {
+                "3": -0.02125,
+                "4": 0.297019,
+                "0": 0.172583
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.057297,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.52093,
+              "b": 0.32967
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.06,
+              "b": 0.013333
+            }
+          ]
+        },
+        {
+          "round": 12,
+          "changes": [
+            {
+              "field": "selected_clients",
+              "a": [
+                3,
+                5,
+                0
+              ],
+              "b": [
+                3,
+                5,
+                4
+              ]
+            },
+            {
+              "field": "accepted_clients",
+              "a": [
+                0
+              ],
+              "b": [
+                5,
+                4
+              ]
+            },
+            {
+              "field": "rejected_clients",
+              "a": [
+                3,
+                5
+              ],
+              "b": [
+                3
+              ]
+            },
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "3": -0.036645,
+                "5": -0.050271,
+                "0": -0.028845
+              },
+              "b": {
+                "3": 0.073618,
+                "5": 0.184677,
+                "4": 0.220325
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.084677
+            },
+            {
+              "field": "cosine_fallback_used",
+              "a": true,
+              "b": false
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.56,
+              "b": 0.607803
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.08,
+              "b": 0.13
+            }
+          ]
+        },
+        {
+          "round": 13,
+          "changes": [
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "3": 0.004635,
+                "0": 0.009948,
+                "4": 0.022379
+              },
+              "b": {
+                "3": 0.036119,
+                "0": 0.111007,
+                "4": 0.183956
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.438903,
+              "b": 0.574561
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.043333,
+              "b": 0.083333
+            }
+          ]
+        },
+        {
+          "round": 14,
+          "changes": [
+            {
+              "field": "selected_clients",
+              "a": [
+                3,
+                5,
+                4
+              ],
+              "b": [
+                3,
+                4,
+                5
+              ]
+            },
+            {
+              "field": "accepted_clients",
+              "a": [
+                5,
+                4
+              ],
+              "b": [
+                4,
+                5
+              ]
+            },
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "3": -0.047792,
+                "5": 0.019153,
+                "4": 0.051205
+              },
+              "b": {
+                "3": 0.015135,
+                "4": 0.128893,
+                "5": 0.052717
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.479616,
+              "b": 0.53303
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.056667,
+              "b": 0.073333
+            }
+          ]
+        },
+        {
+          "round": 15,
+          "changes": [
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "3": -0.041906,
+                "5": -0.086756,
+                "0": -0.072512
+              },
+              "b": {
+                "3": -0.046907,
+                "5": -0.09647,
+                "0": -0.125394
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.594017,
+              "b": 0.574561
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.096667,
+              "b": 0.083333
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file_a": "seed2026_m1-2_stealth_blend_a0p35_robust_tau_0p0.json",
+      "file_b": "seed2026_m1-2_stealth_blend_a0p35_robust_tau_0p02.json",
+      "rounds_a": 40,
+      "rounds_b": 40,
+      "identical_all_rounds": false,
+      "first_diverge_round": 1,
+      "diff_rounds_count": 40,
+      "diverged_fields": [
+        "accepted_clients",
+        "cosine_fallback_used",
+        "cosine_similarity",
+        "effective_cosine_threshold",
+        "global_test_f1",
+        "global_test_fpr",
+        "rejected_clients",
+        "selected_clients",
+        "skipped_update"
+      ],
+      "sample_diffs": [
+        {
+          "round": 1,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "cosine_fallback_used",
+              "a": false,
+              "b": true
+            }
+          ]
+        },
+        {
+          "round": 4,
+          "changes": [
+            {
+              "field": "accepted_clients",
+              "a": [
+                3,
+                5,
+                4
+              ],
+              "b": [
+                4
+              ]
+            },
+            {
+              "field": "rejected_clients",
+              "a": [],
+              "b": [
+                3,
+                5
+              ]
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.665174,
+              "b": 0.663584
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.986667,
+              "b": 0.926667
+            }
+          ]
+        },
+        {
+          "round": 5,
+          "changes": [
+            {
+              "field": "selected_clients",
+              "a": [
+                3,
+                4,
+                0
+              ],
+              "b": [
+                3,
+                4,
+                5
+              ]
+            },
+            {
+              "field": "accepted_clients",
+              "a": [
+                3,
+                4,
+                0
+              ],
+              "b": [
+                3,
+                4,
+                5
+              ]
+            },
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "3": 0.146815,
+                "4": 0.286588,
+                "0": 0.220219
+              },
+              "b": {
+                "3": 0.022266,
+                "4": 0.127617,
+                "5": 0.074944
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.087481,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.673611,
+              "b": 0.680905
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.273333,
+              "b": 0.75
+            }
+          ]
+        },
+        {
+          "round": 6,
+          "changes": [
+            {
+              "field": "selected_clients",
+              "a": [
+                3,
+                5,
+                4
+              ],
+              "b": [
+                0,
+                3,
+                5
+              ]
+            },
+            {
+              "field": "accepted_clients",
+              "a": [
+                5,
+                4
+              ],
+              "b": [
+                0
+              ]
+            },
+            {
+              "field": "rejected_clients",
+              "a": [
+                3
+              ],
+              "b": [
+                3,
+                5
+              ]
+            },
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "3": -0.009945,
+                "5": 0.050748,
+                "4": 0.123148
+              },
+              "b": {
+                "0": -0.004544,
+                "3": -0.018663,
+                "5": -0.049367
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "cosine_fallback_used",
+              "a": false,
+              "b": true
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.683284,
+              "b": 0.639626
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.496667,
+              "b": 0.453333
+            }
+          ]
+        },
+        {
+          "round": 7,
+          "changes": [
+            {
+              "field": "selected_clients",
+              "a": [
+                0,
+                3,
+                4
+              ],
+              "b": [
+                3,
+                5,
+                0
+              ]
+            },
+            {
+              "field": "accepted_clients",
+              "a": [
+                0,
+                3,
+                4
+              ],
+              "b": [
+                3,
+                5,
+                0
+              ]
+            },
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "0": 0.198072,
+                "3": 0.108741,
+                "4": 0.189891
+              },
+              "b": {
+                "3": 0.049581,
+                "5": 0.064057,
+                "0": 0.045551
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.089891,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.607438,
+              "b": 0.680412
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.123333,
+              "b": 0.706667
+            }
+          ]
+        },
+        {
+          "round": 8,
+          "changes": [
+            {
+              "field": "selected_clients",
+              "a": [
+                3,
+                5,
+                4
+              ],
+              "b": [
+                3,
+                4,
+                5
+              ]
+            },
+            {
+              "field": "accepted_clients",
+              "a": [
+                5,
+                4
+              ],
+              "b": [
+                3,
+                4,
+                5
+              ]
+            },
+            {
+              "field": "rejected_clients",
+              "a": [
+                3
+              ],
+              "b": []
+            },
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "3": -0.002904,
+                "5": 0.078364,
+                "4": 0.192354
+              },
+              "b": {
+                "3": 0.065129,
+                "4": 0.175031,
+                "5": 0.03699
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.683403,
+              "b": 0.671851
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.573333,
+              "b": 0.423333
+            }
+          ]
+        },
+        {
+          "round": 9,
+          "changes": [
+            {
+              "field": "selected_clients",
+              "a": [
+                0,
+                3,
+                4
+              ],
+              "b": [
+                3,
+                5,
+                0
+              ]
+            },
+            {
+              "field": "accepted_clients",
+              "a": [
+                0,
+                4
+              ],
+              "b": [
+                0
+              ]
+            },
+            {
+              "field": "rejected_clients",
+              "a": [
+                3
+              ],
+              "b": [
+                3,
+                5
+              ]
+            },
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "0": 0.198976,
+                "3": -0.012871,
+                "4": 0.239271
+              },
+              "b": {
+                "3": -0.12791,
+                "5": -0.169008,
+                "0": -0.005726
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.098976,
+              "b": 0.02
+            },
+            {
+              "field": "cosine_fallback_used",
+              "a": false,
+              "b": true
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.308123,
+              "b": 0.527273
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.006667,
+              "b": 0.08
+            }
+          ]
+        },
+        {
+          "round": 10,
+          "changes": [
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "3": 0.144925,
+                "5": 0.23322,
+                "4": 0.276903
+              },
+              "b": {
+                "3": 0.134435,
+                "5": 0.122552,
+                "4": 0.294755
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.13322,
+              "b": 0.034435
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.54382,
+              "b": 0.676017
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.08,
+              "b": 0.573333
+            }
+          ]
+        },
+        {
+          "round": 11,
+          "changes": [
+            {
+              "field": "selected_clients",
+              "a": [
+                0,
+                3,
+                4
+              ],
+              "b": [
+                3,
+                4,
+                0
+              ]
+            },
+            {
+              "field": "accepted_clients",
+              "a": [
+                0,
+                4
+              ],
+              "b": [
+                4,
+                0
+              ]
+            },
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "0": 0.157297,
+                "3": 0.056117,
+                "4": 0.169264
+              },
+              "b": {
+                "3": -0.02125,
+                "4": 0.297019,
+                "0": 0.172583
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.057297,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.52093,
+              "b": 0.32967
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.06,
+              "b": 0.013333
+            }
+          ]
+        },
+        {
+          "round": 12,
+          "changes": [
+            {
+              "field": "selected_clients",
+              "a": [
+                3,
+                5,
+                0
+              ],
+              "b": [
+                3,
+                5,
+                4
+              ]
+            },
+            {
+              "field": "accepted_clients",
+              "a": [
+                0
+              ],
+              "b": [
+                5,
+                4
+              ]
+            },
+            {
+              "field": "rejected_clients",
+              "a": [
+                3,
+                5
+              ],
+              "b": [
+                3
+              ]
+            },
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "3": -0.036645,
+                "5": -0.050271,
+                "0": -0.028845
+              },
+              "b": {
+                "3": 0.073618,
+                "5": 0.184677,
+                "4": 0.220325
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.084677
+            },
+            {
+              "field": "cosine_fallback_used",
+              "a": true,
+              "b": false
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.56,
+              "b": 0.607803
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.08,
+              "b": 0.13
+            }
+          ]
+        },
+        {
+          "round": 13,
+          "changes": [
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "3": 0.004635,
+                "0": 0.009948,
+                "4": 0.022379
+              },
+              "b": {
+                "3": 0.036119,
+                "0": 0.111007,
+                "4": 0.183956
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.438903,
+              "b": 0.574561
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.043333,
+              "b": 0.083333
+            }
+          ]
+        },
+        {
+          "round": 14,
+          "changes": [
+            {
+              "field": "selected_clients",
+              "a": [
+                3,
+                5,
+                4
+              ],
+              "b": [
+                3,
+                4,
+                5
+              ]
+            },
+            {
+              "field": "accepted_clients",
+              "a": [
+                5,
+                4
+              ],
+              "b": [
+                4,
+                5
+              ]
+            },
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "3": -0.047792,
+                "5": 0.019153,
+                "4": 0.051205
+              },
+              "b": {
+                "3": 0.015135,
+                "4": 0.128893,
+                "5": 0.052717
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.479616,
+              "b": 0.53303
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.056667,
+              "b": 0.073333
+            }
+          ]
+        },
+        {
+          "round": 15,
+          "changes": [
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "3": -0.041906,
+                "5": -0.086756,
+                "0": -0.072512
+              },
+              "b": {
+                "3": -0.046907,
+                "5": -0.09647,
+                "0": -0.125394
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.594017,
+              "b": 0.574561
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.096667,
+              "b": 0.083333
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file_a": "seed2026_m1-2_stealth_blend_a0p5_robust_tau_0p0.json",
+      "file_b": "seed2026_m1-2_stealth_blend_a0p5_robust_tau_0p02.json",
+      "rounds_a": 40,
+      "rounds_b": 40,
+      "identical_all_rounds": false,
+      "first_diverge_round": 1,
+      "diff_rounds_count": 40,
+      "diverged_fields": [
+        "accepted_clients",
+        "cosine_fallback_used",
+        "cosine_similarity",
+        "effective_cosine_threshold",
+        "global_test_f1",
+        "global_test_fpr",
+        "rejected_clients",
+        "selected_clients",
+        "skipped_update"
+      ],
+      "sample_diffs": [
+        {
+          "round": 1,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "cosine_fallback_used",
+              "a": false,
+              "b": true
+            }
+          ]
+        },
+        {
+          "round": 4,
+          "changes": [
+            {
+              "field": "accepted_clients",
+              "a": [
+                3,
+                5,
+                4
+              ],
+              "b": [
+                4
+              ]
+            },
+            {
+              "field": "rejected_clients",
+              "a": [],
+              "b": [
+                3,
+                5
+              ]
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.665174,
+              "b": 0.663584
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.986667,
+              "b": 0.926667
+            }
+          ]
+        },
+        {
+          "round": 5,
+          "changes": [
+            {
+              "field": "selected_clients",
+              "a": [
+                3,
+                4,
+                0
+              ],
+              "b": [
+                3,
+                4,
+                5
+              ]
+            },
+            {
+              "field": "accepted_clients",
+              "a": [
+                3,
+                4,
+                0
+              ],
+              "b": [
+                3,
+                4,
+                5
+              ]
+            },
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "3": 0.146815,
+                "4": 0.286588,
+                "0": 0.220219
+              },
+              "b": {
+                "3": 0.022266,
+                "4": 0.127617,
+                "5": 0.074944
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.087481,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.673611,
+              "b": 0.680905
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.273333,
+              "b": 0.75
+            }
+          ]
+        },
+        {
+          "round": 6,
+          "changes": [
+            {
+              "field": "selected_clients",
+              "a": [
+                3,
+                5,
+                4
+              ],
+              "b": [
+                0,
+                3,
+                5
+              ]
+            },
+            {
+              "field": "accepted_clients",
+              "a": [
+                5,
+                4
+              ],
+              "b": [
+                0
+              ]
+            },
+            {
+              "field": "rejected_clients",
+              "a": [
+                3
+              ],
+              "b": [
+                3,
+                5
+              ]
+            },
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "3": -0.009945,
+                "5": 0.050748,
+                "4": 0.123148
+              },
+              "b": {
+                "0": -0.004544,
+                "3": -0.018663,
+                "5": -0.049367
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "cosine_fallback_used",
+              "a": false,
+              "b": true
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.683284,
+              "b": 0.639626
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.496667,
+              "b": 0.453333
+            }
+          ]
+        },
+        {
+          "round": 7,
+          "changes": [
+            {
+              "field": "selected_clients",
+              "a": [
+                0,
+                3,
+                4
+              ],
+              "b": [
+                3,
+                5,
+                0
+              ]
+            },
+            {
+              "field": "accepted_clients",
+              "a": [
+                0,
+                3,
+                4
+              ],
+              "b": [
+                3,
+                5,
+                0
+              ]
+            },
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "0": 0.198072,
+                "3": 0.108741,
+                "4": 0.189891
+              },
+              "b": {
+                "3": 0.049581,
+                "5": 0.064057,
+                "0": 0.045551
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.089891,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.607438,
+              "b": 0.680412
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.123333,
+              "b": 0.706667
+            }
+          ]
+        },
+        {
+          "round": 8,
+          "changes": [
+            {
+              "field": "selected_clients",
+              "a": [
+                3,
+                5,
+                4
+              ],
+              "b": [
+                3,
+                4,
+                5
+              ]
+            },
+            {
+              "field": "accepted_clients",
+              "a": [
+                5,
+                4
+              ],
+              "b": [
+                3,
+                4,
+                5
+              ]
+            },
+            {
+              "field": "rejected_clients",
+              "a": [
+                3
+              ],
+              "b": []
+            },
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "3": -0.002904,
+                "5": 0.078364,
+                "4": 0.192354
+              },
+              "b": {
+                "3": 0.065129,
+                "4": 0.175031,
+                "5": 0.03699
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.683403,
+              "b": 0.671851
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.573333,
+              "b": 0.423333
+            }
+          ]
+        },
+        {
+          "round": 9,
+          "changes": [
+            {
+              "field": "selected_clients",
+              "a": [
+                0,
+                3,
+                4
+              ],
+              "b": [
+                3,
+                5,
+                0
+              ]
+            },
+            {
+              "field": "accepted_clients",
+              "a": [
+                0,
+                4
+              ],
+              "b": [
+                0
+              ]
+            },
+            {
+              "field": "rejected_clients",
+              "a": [
+                3
+              ],
+              "b": [
+                3,
+                5
+              ]
+            },
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "0": 0.198976,
+                "3": -0.012871,
+                "4": 0.239271
+              },
+              "b": {
+                "3": -0.12791,
+                "5": -0.169008,
+                "0": -0.005726
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.098976,
+              "b": 0.02
+            },
+            {
+              "field": "cosine_fallback_used",
+              "a": false,
+              "b": true
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.308123,
+              "b": 0.527273
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.006667,
+              "b": 0.08
+            }
+          ]
+        },
+        {
+          "round": 10,
+          "changes": [
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "3": 0.144925,
+                "5": 0.23322,
+                "4": 0.276903
+              },
+              "b": {
+                "3": 0.134435,
+                "5": 0.122552,
+                "4": 0.294755
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.13322,
+              "b": 0.034435
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.54382,
+              "b": 0.676017
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.08,
+              "b": 0.573333
+            }
+          ]
+        },
+        {
+          "round": 11,
+          "changes": [
+            {
+              "field": "selected_clients",
+              "a": [
+                0,
+                3,
+                4
+              ],
+              "b": [
+                3,
+                4,
+                0
+              ]
+            },
+            {
+              "field": "accepted_clients",
+              "a": [
+                0,
+                4
+              ],
+              "b": [
+                4,
+                0
+              ]
+            },
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "0": 0.157297,
+                "3": 0.056117,
+                "4": 0.169264
+              },
+              "b": {
+                "3": -0.02125,
+                "4": 0.297019,
+                "0": 0.172583
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.057297,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.52093,
+              "b": 0.32967
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.06,
+              "b": 0.013333
+            }
+          ]
+        },
+        {
+          "round": 12,
+          "changes": [
+            {
+              "field": "selected_clients",
+              "a": [
+                3,
+                5,
+                0
+              ],
+              "b": [
+                3,
+                5,
+                4
+              ]
+            },
+            {
+              "field": "accepted_clients",
+              "a": [
+                0
+              ],
+              "b": [
+                5,
+                4
+              ]
+            },
+            {
+              "field": "rejected_clients",
+              "a": [
+                3,
+                5
+              ],
+              "b": [
+                3
+              ]
+            },
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "3": -0.036645,
+                "5": -0.050271,
+                "0": -0.028845
+              },
+              "b": {
+                "3": 0.073618,
+                "5": 0.184677,
+                "4": 0.220325
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.084677
+            },
+            {
+              "field": "cosine_fallback_used",
+              "a": true,
+              "b": false
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.56,
+              "b": 0.607803
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.08,
+              "b": 0.13
+            }
+          ]
+        },
+        {
+          "round": 13,
+          "changes": [
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "3": 0.004635,
+                "0": 0.009948,
+                "4": 0.022379
+              },
+              "b": {
+                "3": 0.036119,
+                "0": 0.111007,
+                "4": 0.183956
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.438903,
+              "b": 0.574561
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.043333,
+              "b": 0.083333
+            }
+          ]
+        },
+        {
+          "round": 14,
+          "changes": [
+            {
+              "field": "selected_clients",
+              "a": [
+                3,
+                5,
+                4
+              ],
+              "b": [
+                3,
+                4,
+                5
+              ]
+            },
+            {
+              "field": "accepted_clients",
+              "a": [
+                5,
+                4
+              ],
+              "b": [
+                4,
+                5
+              ]
+            },
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "3": -0.047792,
+                "5": 0.019153,
+                "4": 0.051205
+              },
+              "b": {
+                "3": 0.015135,
+                "4": 0.128893,
+                "5": 0.052717
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.479616,
+              "b": 0.53303
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.056667,
+              "b": 0.073333
+            }
+          ]
+        },
+        {
+          "round": 15,
+          "changes": [
+            {
+              "field": "cosine_similarity",
+              "a": {
+                "3": -0.041906,
+                "5": -0.086756,
+                "0": -0.072512
+              },
+              "b": {
+                "3": -0.046907,
+                "5": -0.09647,
+                "0": -0.125394
+              }
+            },
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "global_test_f1",
+              "a": 0.594017,
+              "b": 0.574561
+            },
+            {
+              "field": "global_test_fpr",
+              "a": 0.096667,
+              "b": 0.083333
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file_a": "seed42_m1-2_scaled_flip_s0p5_robust_tau_0p0.json",
+      "file_b": "seed42_m1-2_scaled_flip_s0p5_robust_tau_0p02.json",
+      "rounds_a": 40,
+      "rounds_b": 40,
+      "identical_all_rounds": false,
+      "first_diverge_round": 1,
+      "diff_rounds_count": 40,
+      "diverged_fields": [
+        "accepted_clients",
+        "cosine_fallback_used",
+        "cosine_similarity",
+        "effective_cosine_threshold",
+        "global_test_f1",
+        "global_test_fpr",
+        "rejected_clients"
+      ],
+      "sample_diffs": [
+        {
+          "round": 1,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 4,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 5,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 6,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.016224,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 7,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 8,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 9,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 10,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 11,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 12,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "cosine_fallback_used",
+              "a": false,
+              "b": true
+            }
+          ]
+        },
+        {
+          "round": 13,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 14,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 15,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file_a": "seed42_m1-2_scaled_flip_s2p0_robust_tau_0p0.json",
+      "file_b": "seed42_m1-2_scaled_flip_s2p0_robust_tau_0p02.json",
+      "rounds_a": 40,
+      "rounds_b": 40,
+      "identical_all_rounds": false,
+      "first_diverge_round": 1,
+      "diff_rounds_count": 40,
+      "diverged_fields": [
+        "accepted_clients",
+        "cosine_fallback_used",
+        "cosine_similarity",
+        "effective_cosine_threshold",
+        "global_test_f1",
+        "global_test_fpr",
+        "rejected_clients"
+      ],
+      "sample_diffs": [
+        {
+          "round": 1,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 4,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 5,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 6,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.016224,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 7,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 8,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 9,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 10,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 11,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 12,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "cosine_fallback_used",
+              "a": false,
+              "b": true
+            }
+          ]
+        },
+        {
+          "round": 13,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 14,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 15,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file_a": "seed42_m1-2_stealth_blend_a0p2_robust_tau_0p0.json",
+      "file_b": "seed42_m1-2_stealth_blend_a0p2_robust_tau_0p02.json",
+      "rounds_a": 40,
+      "rounds_b": 40,
+      "identical_all_rounds": false,
+      "first_diverge_round": 1,
+      "diff_rounds_count": 40,
+      "diverged_fields": [
+        "accepted_clients",
+        "cosine_fallback_used",
+        "cosine_similarity",
+        "effective_cosine_threshold",
+        "global_test_f1",
+        "global_test_fpr",
+        "rejected_clients"
+      ],
+      "sample_diffs": [
+        {
+          "round": 1,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 4,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 5,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 6,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.016224,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 7,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 8,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 9,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 10,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 11,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 12,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "cosine_fallback_used",
+              "a": false,
+              "b": true
+            }
+          ]
+        },
+        {
+          "round": 13,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 14,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 15,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file_a": "seed42_m1-2_stealth_blend_a0p35_robust_tau_0p0.json",
+      "file_b": "seed42_m1-2_stealth_blend_a0p35_robust_tau_0p02.json",
+      "rounds_a": 40,
+      "rounds_b": 40,
+      "identical_all_rounds": false,
+      "first_diverge_round": 1,
+      "diff_rounds_count": 40,
+      "diverged_fields": [
+        "accepted_clients",
+        "cosine_fallback_used",
+        "cosine_similarity",
+        "effective_cosine_threshold",
+        "global_test_f1",
+        "global_test_fpr",
+        "rejected_clients"
+      ],
+      "sample_diffs": [
+        {
+          "round": 1,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 4,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 5,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 6,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.016224,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 7,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 8,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 9,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 10,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 11,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 12,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "cosine_fallback_used",
+              "a": false,
+              "b": true
+            }
+          ]
+        },
+        {
+          "round": 13,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 14,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 15,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "file_a": "seed42_m1-2_stealth_blend_a0p5_robust_tau_0p0.json",
+      "file_b": "seed42_m1-2_stealth_blend_a0p5_robust_tau_0p02.json",
+      "rounds_a": 40,
+      "rounds_b": 40,
+      "identical_all_rounds": false,
+      "first_diverge_round": 1,
+      "diff_rounds_count": 40,
+      "diverged_fields": [
+        "accepted_clients",
+        "cosine_fallback_used",
+        "cosine_similarity",
+        "effective_cosine_threshold",
+        "global_test_f1",
+        "global_test_fpr",
+        "rejected_clients"
+      ],
+      "sample_diffs": [
+        {
+          "round": 1,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 2,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 3,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 4,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 5,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 6,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.016224,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 7,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 8,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 9,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 10,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 11,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 12,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            },
+            {
+              "field": "cosine_fallback_used",
+              "a": false,
+              "b": true
+            }
+          ]
+        },
+        {
+          "round": 13,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 14,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        },
+        {
+          "round": 15,
+          "changes": [
+            {
+              "field": "effective_cosine_threshold",
+              "a": 0.0,
+              "b": 0.02
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "summary_agg_2_audit": {
+    "present": true,
+    "row_count": 36,
+    "unique_key_count": 36,
+    "duplicate_keys": [],
+    "missing_flag_rows": 0
+  }
+}

@@ -1,0 +1,190 @@
+\documentclass[12pt,a4paper]{report}
+
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{algorithm}
+\usepackage{algpseudocode}
+
+\begin{document}
+
+\chapter{Theoretical Foundations: LUCID and FLAD}
+
+\label{chap:theory}
+
+\section{LUCID: Traffic Representation for DDoS Detection}
+\label{sec:lucid}
+
+LUCID (Lightweight, Usable CNN in DDoS) represents network traffic as time
+windows rather than complete network sessions. Within a time window, packets
+belonging to a flow are ordered chronologically and represented as a tensor
+\[
+X \in \mathbb{R}^{N\times d},
+\]
+where $N$ is the maximum number of packets in a sample and $d$ is the number
+of packet features (in this project's pipeline, $d=11$). If a flow contains
+fewer than $N$ packets, the tensor is zero-padded. This representation allows
+the system to make a decision from a limited traffic segment instead of
+waiting for a TCP/UDP session to end.
+
+Typical features include packet timing and length, high-level protocol, IP
+flags, TCP/UDP/ICMP fields, and related protocol attributes. With a 10-second
+window, each sample can be organized as an $(N,10,11)$ tensor and passed to a
+1D-CNN or, after reshaping, to a fully connected network. For federated
+learning, an important consideration is that feature distributions may differ
+between clients (non-IID), and flows associated with some attack types may be
+out-of-distribution (OOD) with respect to most other types.
+
+\subsection{Tensor Representation and Binary Classification}
+
+Let $x_i\in\mathbb{R}^{N\times d}$ be a traffic sample and
+$y_i\in\{0,1\}$ its corresponding label (benign is 0 and DDoS is 1). The
+neural network $f_{\theta}$ predicts
+\[
+p_i=\Pr(y_i=1\mid x_i;\theta).
+\]
+During training, the binary cross-entropy loss over a batch $B$ is
+\[
+\mathcal{L}(\theta;B)
+=-\frac{1}{|B|}\sum_{i\in B}
+\left[y_i\log p_i+(1-y_i)\log(1-p_i)\right].
+\]
+The detection system aims to learn $\theta$ such that it can distinguish
+benign traffic from DDoS traffic in unseen data while maintaining latency
+appropriate for an online system.
+
+\section{Federated Learning and FedAvg}
+\label{sec:fedavg}
+
+Federated Learning (FL) enables a set of clients to train a shared global
+model without exchanging local training data. Consider $K$ clients, where
+client $k$ has $n_k$ samples. Federated round $t$ consists of three main
+steps: the server sends the global model $w^t$, selected clients train on local
+data and send updates back, and the server aggregates those updates into a
+new model.
+
+FedAvg computes a weighted average according to the size of the local datasets:
+\[
+w^{t+1}
+=\frac{\sum_{k=1}^{K} n_k w_k^{t+1}}
+       {\sum_{k=1}^{K} n_k}.
+\label{eq:fedavg}
+\]
+Common variants configure each client to run $E$ local epochs with batch size
+$B$; the number of gradient steps is therefore influenced indirectly by the
+size of the local dataset. FedAvg must be evaluated in a network-security
+context with two practical considerations: the server may not possess test
+data for stopping decisions, and client datasets may be imbalanced and
+non-IID. In DDoS detection, especially for new or small attack classes,
+sample-count weighting can reduce the influence of rare profiles.
+
+\section{FLAD: Adaptive Federated Training}
+\label{sec:flad}
+
+Unlike FedAvg's predominantly random client selection, FLAD uses the
+evaluation results on local validation sets to coordinate federated rounds.
+A client does not send raw validation data; it sends only an evaluation score
+$a_c$ (F1 score is used in this project) to the server. Its key components are:
+\begin{itemize}
+  \item selecting clients whose scores are below the mean score;
+  \item allocating more epochs/steps to clients that are harder to learn;
+  \item replacing the weighted parameter average with an arithmetic parameter
+  average in the original FLAD design;
+  \item early stopping based on lack of improvement in the mean score.
+\end{itemize}
+FLAD therefore does not require the server to possess test or attack data
+representative of every attack type. However, trust in client-reported $a_c$
+introduces a validation-spoofing risk when a malicious client reports incorrect
+scores or trains on compromised data.
+
+\subsection{Algorithm 1: Adaptive Federated Training Round}
+\label{alg:flad-main}
+
+\begin{algorithm}[t]
+\caption{FLAD training management at the server}
+\label{alg:flad-main-algo}
+\begin{algorithmic}[1]
+\State Initialize global model $w^0$ and client set $\mathcal C$.
+\State Assign maximum epochs and MBGD steps to the initial clients.
+\For{$t=1,2,\ldots$}
+  \ForAll{$c\in\mathcal C_t$}
+    \State Client $c$ updates $w^t_c \gets \textsc{LocalUpdate}(w^t,e_c,s_c)$.
+  \EndFor
+  \State $w^{t+1}\gets|\mathcal C|^{-1}\sum_{c\in\mathcal C}w_c^t$
+  \State Send $w^{t+1}$ to all clients and collect $a_c$ from local validation.
+  \State $a_\mu\gets|\mathcal C|^{-1}\sum_c a_c$
+  \If{$a_\mu$ improves the best model}
+    \State Store $w^{t+1}$ and reset the patience counter
+  \Else
+    \State Increment the patience counter
+  \EndIf
+  \If{patience threshold is reached}
+    \State Send the best model to clients and terminate
+  \Else
+    \State $\mathcal C_{t+1}\gets\textsc{SelectClients}(\mathcal C,[a_c],a_\mu)$
+  \EndIf
+\EndFor
+\end{algorithmic}
+\end{algorithm}
+
+\subsection{Algorithm 2: Client Selection and Workload Allocation}
+\label{alg:flad-select}
+
+\begin{algorithm}[t]
+\caption{Client selection and epoch/step allocation in FLAD}
+\label{alg:flad-select-algo}
+\begin{algorithmic}[1]
+\State $\mathcal C'\gets\{c\in\mathcal C:a_c\le a_\mu\}$.
+\State $a_{\min}\gets\min_{c\in\mathcal C'}a_c$, $a_{\max}\gets\max_{c\in\mathcal C'}a_c$.
+\ForAll{$c\in\mathcal C'$}
+  \If{$a_{\max}=a_{\min}$}
+    \State $\sigma_c\gets 1$
+  \Else
+    \State $\sigma_c\gets(a_{\max}-a_c)/(a_{\max}-a_{\min})$
+  \EndIf
+  \State $e_c=e_{\min}+(e_{\max}-e_{\min})\sigma_c$
+  \State $s_c=s_{\min}+(s_{\max}-s_{\min})\sigma_c$
+\EndFor
+\State Return $\mathcal C'$ together with $(e_c,s_c)$.
+\end{algorithmic}
+\end{algorithm}
+
+When $a_c$ is low, $\sigma_c$ is close to 1 and the client receives more
+epochs and MBGD steps. Conversely, a client with a higher score receives less
+computation. This distinguishes FLAD from approaches that fix the number of
+epochs and batch size for every client.
+
+\subsection{Algorithm 3: Local Training at a Client}
+\label{alg:flad-local}
+
+\begin{algorithm}[t]
+\caption{Local update at client $c$}
+\label{alg:flad-local-algo}
+\begin{algorithmic}[1]
+\State Load $(X_c^{\mathrm{train}},y_c^{\mathrm{train}})$.
+\State Initialize the model from global parameters $w^t$.
+\If{$s_c>0$}
+  \State $b_c\gets\max(|X_c^{\mathrm{train}}|/s_c,1)$.
+\EndIf
+\State Split data into batches of size $b_c$.
+\For{$e=1,\ldots,e_c$}
+  \ForAll{batch $b$}
+    \State $w\gets w-\eta\nabla\mathcal L(w;b)$.
+  \EndFor
+\EndFor
+\State Return the model or gradients to the server according to the deployment design.
+\end{algorithmic}
+\end{algorithm}
+
+\section{Advantages, Limitations, and Vulnerabilities of Original FLAD}
+\label{sec:flad-limitations}
+
+FLAD reduces convergence time by concentrating resources on clients that are
+harder to learn and does not require the server to collect a test set.
+Under non-IID data, this mechanism can learn rare or OOD attack types better
+than FedAvg. However, unauthenticated local evaluation scores form a control 
+channel: a client can exploit them to request additional rounds or bias
+client selection. The original paper acknowledges the risks of a federation
+that is not fully trustworthy in the Threat Model and Discussion, but complete
+poisoning protection is outside that study's scope. The next chapter analyzes
+this gap and proposes Robust-FLAD.
+\end{document}

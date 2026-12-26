@@ -1,0 +1,242 @@
+\documentclass[12pt,a4paper]{report}
+
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{algorithm}
+\usepackage{algpseudocode}
+
+\begin{document}
+\chapter{Robust-FLAD: Update Filtering and Resilient Aggregation}
+\label{chap:robust-flad}
+
+\section{Research Gap in the Original FLAD Paper}
+\label{sec:research-gap}
+
+The original FLAD paper assumes that the server and clients are not malicious;
+that is, they do not attempt to corrupt the model using mislabeled data or
+purposefully crafted updates (Section 4). It also notes in Section 9 that
+poisoning attacks remain a serious risk and can affect IDSs, but discusses
+this mainly as a concern outside the scope of the study rather than providing
+a complete FLAD defense. These assumptions expose a specific research gap:
+\begin{enumerate}
+  \item \textbf{Validation spoofing:} FLAD trusts the F1/accuracy values
+  reported by clients. A malicious client can report a low value to prolong
+  training or a value that does not reflect true performance.
+  \item \textbf{Model poisoning:} a corrupted local update can disrupt the
+  global model even if the client participates in validation-based selection.
+\end{enumerate}
+
+Using a test set at the server does not resolve both issues if sensitive
+data cannot be shared. Robust-FLAD is therefore designed to preserve FLAD's
+no-exchange-of-raw-validation/test-data property while checking consistency
+among \emph{parameter updates} and using an outlier-resistant aggregator.
+
+\section{Overall Design}
+\label{sec:robust-design}
+
+Robust-FLAD extends original FLAD with the following defense pipeline:
+\begin{enumerate}
+  \item maintain a minimum client quorum so that a round does not rely on too
+  few clients;
+  \item apply adaptive FLAD-style training but exclude/quarantine clients that
+  report invalid validation information;
+  \item compute each client's parameter-change vector
+  $\Delta_c=w_c-w$ relative to the global model;
+  \item normalize the vectors to measure update direction, then filter using
+  leave-one-out cosine similarity and MAD;
+  \item aggregate accepted updates using coordinate-wise median.
+\end{enumerate}
+
+The design does not require raw validation/test data to be shared; clients
+can continue to keep their local datasets private. The server may nevertheless
+receive parameter/update vectors and metadata, so this mechanism is not a
+replacement for privacy techniques such as secure aggregation or differential
+privacy.
+
+\section{Update Vectors and Cosine Similarity}
+\label{sec:cosine}
+
+Assume the global model contains $L$ parameter tensors and the local model of
+client $c$ is $w_c$. The update vector is flattened as
+\[
+\Delta_c=\operatorname{vec}(w_c-w)
+\in\mathbb R^d.
+\]
+In this project's implementation, parameter tensors are converted to float64,
+subtracted from the corresponding global tensors, and concatenated into a
+one-dimensional vector.
+
+Rather than comparing only update magnitude, Robust-FLAD normalizes vectors
+to compare direction:
+\[
+u_c=\frac{\Delta_c}{\|\Delta_c\|_2+\varepsilon}.
+\]
+Cosine similarity between two updates is
+\[
+\operatorname{cos}(u_i,u_j)
+=\frac{u_i^\top u_j}
+{\|u_i\|_2\|u_j\|_2}.
+\]
+For a zero vector, the implementation uses a stable guard: two equivalent
+zero vectors have similarity 1; otherwise, similarity is 0. To reduce the
+influence of an individual vector on the median reference, the server uses a
+leave-one-out calculation. For client $i$, the reference is the coordinate-wise
+median of peer normalized updates:
+\[
+m_{-i}=\operatorname{median}_{j\neq i} u_j,
+\qquad
+s_i=\operatorname{cos}(u_i,m_{-i}).
+\]
+
+An update is accepted if $s_i$ is not below the cosine threshold and is not
+removed by the MAD check:
+\[
+\tau_{\mathrm{MAD}}
+=\operatorname{median}(s)-k_{\mathrm{MAD}}
+\cdot\operatorname{MAD}(s),
+\]
+where
+\[
+\operatorname{MAD}(s)
+=\operatorname{median}_i
+\left|s_i-\operatorname{median}(s)\right|.
+\]
+In the code, the effective threshold is
+\[
+\tau_{\mathrm{eff}}
+=\max(\tau_{\mathrm{cos}},\tau_{\mathrm{MAD}})
+\]
+with MAD constrained by the configured floor. For rounds with too few updates
+or during warm-up, fallback behavior preserves initialization behavior or the
+configured threshold to avoid removing an entire update set.
+
+\section{Coordinate-wise Median Aggregation}
+\label{sec:median}
+
+After filtering, the server has the set $\mathcal A$ of accepted updates.
+For coordinate $r$ of parameter tensor $\ell$, the median is
+\[
+\widetilde\Delta_{\ell,r}
+=\operatorname{median}
+\{(w_c-w)_{\ell,r}:c\in\mathcal A\}.
+\]
+The new global model is
+\[
+w^{t+1}_{\ell,r}
+=w^t_{\ell,r}
++\widetilde\Delta_{\ell,r}.
+\]
+
+Median aggregation has an advantage: an update with an extreme value in a
+few coordinates does not automatically pull every parameter toward the
+outlier. However, median does not preserve local dataset-weighting semantics
+like FedAvg. This is an intentional trade-off for increased resilience under
+poisoning. For an even number of values, NumPy-style median is the average of
+the two central values.
+
+\section{Minimum Quorum and Validation-Spoofing Handling}
+\label{sec:quorum}
+
+Robust-FLAD maintains a minimum client quorum so that the server does not
+perform aggregation from too few updates. The procedure is:
+\begin{enumerate}
+  \item adaptively select clients satisfying $a_c\le a_\mu$;
+  \item if fewer clients are selected than the quorum, supplement them with
+  honest clients according to round-robin or lowest-F1 policy;
+  \item quarantine clients flagged for validation spoofing from quorum and
+  filtering;
+  \item malicious/spoofed clients may be configured to participate in quorum
+  in evaluation experiments, but they do not automatically bypass update
+  filtering.
+\end{enumerate}
+
+Spoof warnings are coordination signals, not cryptographic proof of client
+honesty. In the experiments, a malicious client can report a fixed low F1
+while participating in adaptive scheduling and simultaneously flip local
+labels. Robust-FLAD should therefore combine both signals: the
+validation warning and update consistency.
+
+\section{Fallback and Stall Recovery}
+\label{sec:fallback}
+
+Not every cosine-filtering round has at least one valid update. If all updates
+are rejected, the server can:
+\begin{enumerate}
+  \item keep the global model unchanged and mark the round as skipped;
+  \item fallback to the best peer update if cosine similarity reaches
+  $\tau_{\mathrm{fallback}}$;
+  \item activate stall recovery if consecutive skipped rounds exceed the
+  configured limit, potentially retaining the best update even when it is below
+  the fallback floor.
+\end{enumerate}
+This prevents the server from becoming stuck if an entire batch is considered
+outlying, while limiting the influence of a single update. An update retained
+through fallback is not necessarily trusted absolutely; it is only a safe
+recovery action in the absence of consensus.
+
+\section{Per-Round Robust-FLAD Protocol}
+\label{sec:robust-algorithm}
+
+\begin{algorithm}[t]
+\caption{Robust-FLAD at the server}
+\label{alg:robust-flad}
+\begin{algorithmic}[1]
+\State For each client $c$, broadcast the global model and collect validation
+  score $a_c$ and a validation-spoof warning.
+\State Exclude/quarantine suspicious clients from the honest set.
+\State Select clients through FLAD and supplement to the minimum quorum.
+\ForAll{selected clients}
+  \State $w_c\gets\textsc{LocalUpdate}(w,a_c)$
+  \State $\Delta_c\gets\operatorname{vec}(w_c-w)$
+\EndFor
+\State Normalize $\Delta_c$ to obtain $u_c$.
+\ForAll{$c$}
+  \State $m_{-c}\gets\operatorname{median}_{j\neq c}u_j$
+  \State $s_c\gets\operatorname{cos}(u_c,m_{-c})$
+\EndFor
+\State Compute effective cosine/MAD threshold.
+\State Filter quarantined clients and updates below the threshold.
+\If{no accepted update remains}
+  \State Activate fallback/stall recovery or skip the round.
+\Else
+  \State $w\gets w+\operatorname{CoordinateMedian}(\{\Delta_c:c\in\mathcal A\})$
+\EndIf
+\State Evaluate the global model on the shared test set and record logs.
+\end{algorithmic}
+\end{algorithm}
+
+The pseudocode corresponds to the components in
+\texttt{robust\_server.py}. The key difference from original FLAD is that the
+model is not updated directly from an arithmetic average of all client
+parameters; the server first checks update-direction consistency and then
+aggregates using median.
+
+\section{Risk Analysis and Limitations}
+\label{sec:robust-risk}
+
+Robust-FLAD cannot remove every malicious update in every scenario. An
+adversary that knows the parameters and thresholds can craft a local update
+that appears direction-consistent but still disrupts the model. Moreover, if
+a colluding client group constitutes a majority, median can represent malicious
+consensus instead of honest consensus. Limitations to discuss include:
+\begin{itemize}
+  \item cosine measures direction only and does not prove that an update is
+  correct or benign;
+  \item normalization may allow scaled-down updates to appear aligned with
+  legitimate updates, so additional cross-checking is needed;
+  \item coordinate-wise median can slow convergence relative to FedAvg when
+  honest updates have high variance;
+  \item warm-up and fallback may accept contaminated updates before enough
+  data is available for reliable estimation;
+  \item the server observes update shapes and values; Robust-FLAD does not
+  provide confidentiality against a single curious server.
+\end{itemize}
+
+Within the project scope, this design is a practical defense: it reduces the
+impact of a malicious client/label flipping and aims to maintain F1 under
+poisoning while preserving adaptive scheduling and avoiding the exchange of
+raw validation/test data. Experiments should compare original FLAD and
+Robust-FLAD using the same seed, round count, data, and malicious-client ratio,
+avoiding conclusions based on non-equivalent configurations.
+
+\end{document}

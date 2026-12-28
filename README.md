@@ -1,6 +1,7 @@
 # FLAD: Adaptive Federated Learning for DDoS Attack Detection
 
 Đồ án môn học **NT140.R12** – Nhóm 4:
+
 - **Đỗ Tiến Dương** (24520357) – Triển khai phân tán, Demo & Mitigation
 - **Nguyễn Lâm Minh Khoa** (24520830) – Tiền xử lý CIC-DDoS2019 & Benchmark
 - **Huỳnh Anh Khôi** (23520764) – Mô hình & Cải tiến Robust-FLAD (Research Gap)

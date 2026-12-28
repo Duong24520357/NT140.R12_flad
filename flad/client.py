@@ -133,14 +133,18 @@ class FLADClient:
         return int(len(self.y_val))
 
     def _reset_optimizer_state(self) -> None:
-        """Reset optimizer momentum/iteration slots without touching learning_rate."""
+        """Reset optimizer slot variables while preserving learning rate."""
         optimizer = getattr(self.model, "optimizer", None)
         if optimizer is None:
             return
         lr_var = getattr(optimizer, "_learning_rate", None)
-        for var in optimizer.variables:
-            var_short_name = getattr(var, "name", "").split(":")[0].split("/")[-1].lower()
-            if var is lr_var or var_short_name in {"learning_rate", "lr"}:
+        for var in getattr(optimizer, "variables", []):
+            if var is lr_var:
+                continue
+            name = getattr(var, "name", "").split(":")[0].split("/")[-1].lower()
+            if name in {"learning_rate", "lr", "learning_rate_schedule"}:
+                continue
+            if "iteration" in name or "step" in name:
                 continue
             var.assign(tf.zeros_like(var))
 

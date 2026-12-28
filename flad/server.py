@@ -56,7 +56,13 @@ def discover_client_ids(data_dir: str | Path) -> list[int]:
     for entry in base.iterdir():
         if not entry.is_file():
             continue
-        match = train_pattern.match(entry.name) or single_pattern.match(entry.name)
+        match = train_pattern.match(entry.name)
+        if match:
+            cid = int(match.group(1))
+            if (base / f"client_{cid}_val.h5").is_file():
+                ids.add(cid)
+            continue
+        match = single_pattern.match(entry.name)
         if match:
             ids.add(int(match.group(1)))
 
